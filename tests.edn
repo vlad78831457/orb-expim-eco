@@ -1,0 +1,5 @@
+;; Сетка тестов (evo/docs/TESTS.md): путь → тесты. Пока проверка одна — :check гоняется всегда;
+;; когда появится код в src/ — свои тесты и правила путей. Файл вне сетки — FAIL (tools/check.sh).
+{:tests [[:check {:what "файлы, ссылки, секреты, схема узлов think/, сетка (tools/grid.clj), порчи" :run "sh tools/check.sh"}]]
+ :always [:check]
+ :paths [["**" [:check]]]}
