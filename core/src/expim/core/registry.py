@@ -17,3 +17,9 @@ def modules() -> list[dict]:
 
 def routers(ctx) -> list:
     return [importlib.import_module(f"{m['package']}.api").router(ctx) for m in modules()]
+
+
+def signals(ctx) -> dict[str, int]:
+    """Опросить модули с signals.py (события в данных: кончается, убыток…): {модуль: новых событий}."""
+    return {m["id"]: importlib.import_module(f"{m['package']}.signals").emit(ctx) for m in modules()
+            if resources.files(m["package"]).joinpath("signals.py").is_file()}

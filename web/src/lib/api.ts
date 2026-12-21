@@ -1,5 +1,5 @@
 // Клиент API: один на все модули; страницы не знают про fetch.
-import type { CatalogRow, Efficiency, Explain, Issue, Module } from "./types";
+import type { CatalogRow, Efficiency, Explain, Inventory, Issue, Module, Task, Tasks } from "./types";
 
 async function req<T>(path: string, init?: RequestInit): Promise<T> {
   const r = await fetch(path, init);
@@ -25,6 +25,15 @@ export const api = {
   catalog: () => req<CatalogRow[]>("/api/catalog"),
   issues: () => req<Issue[]>("/api/catalog/issues"),
   link: (mp: string, mp_id: string, sku: string) =>
-    req<{ ok: boolean }>("/api/catalog/link", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ mp, mp_id, sku }) }),
+    req<{ ok: boolean }>("/api/catalog/link", json({ mp, mp_id, sku })),
   modules: () => req<Module[]>("/api/modules"),
+  inventory: (mp?: string) => req<Inventory>(`/api/inventory${mp ? `?mp=${mp}` : ""}`),
+  tasks: () => req<Tasks>("/api/automation/tasks"),
+  done: (id: number, result?: string, note?: string) => req<{ task: Task; next: Task[] }>(`/api/automation/tasks/${id}/done`, json({ result, note })),
+  newProduct: (sku: string, name: string) => req<{ sku: string; missing_on: string[] }>("/api/catalog/products", json({ sku, name })),
+  signals: () => req<Record<string, number>>("/api/automation/signals", { method: "POST" }),
 };
+
+function json(body: unknown): RequestInit {
+  return { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) };
+}

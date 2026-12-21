@@ -1,11 +1,12 @@
 {
   "id": "catalog",
   "name": "Каталог товаров",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "Один товар — карточки на всех площадках: Ozon sku и WB nmID ↔ наш артикул; расхождения и связь по штрихкоду",
   "depends": [],
   "reads": ["listings", "products", "purchase"],
-  "writes": ["listings.sku"],
-  "api": ["GET /api/catalog", "GET /api/catalog/issues", "POST /api/catalog/link"],
+  "writes": ["products", "listings.sku"],
+  "emits": ["catalog.new_product"],
+  "api": ["GET /api/catalog", "GET /api/catalog/issues", "POST /api/catalog/link", "POST /api/catalog/products"],
   "next": ["наш артикул вручную и импорт из 1С/МойСклад", "варианты (размер, цвет)", "цены и акции по площадкам → модуль pricing"]
 }

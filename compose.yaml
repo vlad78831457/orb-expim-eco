@@ -10,7 +10,7 @@ services:
   api:
     image: orb-expim-eco-backend
     depends_on: {db: {condition: service_completed_successfully}}
-    ports: ["8000:8000"]
+    ports: ["${EXPIM_API_PORT:-8000}:8000"]
     volumes: [expim-db:/db]
     environment:
       EXPIM_GATEWAYS: ${EXPIM_GATEWAYS:-mock}     # live — API площадок, ключи ниже
@@ -22,7 +22,7 @@ services:
   web:
     build: web
     depends_on: [api]
-    ports: ["8080:80"]
+    ports: ["${EXPIM_WEB_PORT:-8080}:80"]
 
   pytest:                       # тесты частей: T=core/tests (по умолчанию все); без сети
     build: {context: ., args: {DEV: "1"}}

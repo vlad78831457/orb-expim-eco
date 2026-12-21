@@ -1,0 +1,12 @@
+{
+  "id": "inventory",
+  "name": "Склад",
+  "version": "0.1.0",
+  "summary": "Остатки по складам площадок, скорость продаж, дни запаса; что кончается, что залежалось, сколько докупить",
+  "depends": ["catalog"],
+  "reads": ["stock", "sale", "return", "purchase", "listings.sku"],
+  "writes": [],
+  "emits": ["inventory.running_out", "inventory.overstock"],
+  "api": ["GET /api/inventory"],
+  "next": ["свой склад: приёмка и отгрузка на площадки (модуль supply)", "история остатков по дням", "сезонность в скорости продаж"]
+}

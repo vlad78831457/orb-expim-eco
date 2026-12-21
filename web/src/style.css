@@ -13,3 +13,4 @@ th{cursor:pointer;background:#fafbfc;position:sticky;top:0}
 td:nth-child(-n+3),th:nth-child(-n+3){text-align:left}
 tr.loss{background:#fdecec} tr.low{background:#fff7e0} tr.nocost{color:#888} tbody tr:hover{outline:1px solid #9ab}
 .err{color:#b00} .miss{color:#b00} .issues li{margin:4px 0} small{color:#667} .mods{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:12px} .col h3{margin:4px 0} .task{margin-top:8px} .task.done{opacity:.55} .acts{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap} .msg{background:#eef6ff;padding:6px 10px;border-radius:6px}

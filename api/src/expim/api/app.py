@@ -23,15 +23,18 @@ def seed(ctx: Ctx) -> dict:
     """Первый запуск: пустой журнал заполняется с мок-шлюзов и закупками из тестовых данных."""
     rep = sync(ctx.store, ctx.gateways, DEMO_FROM, DEMO_TO)
     rep["purchases"] = load_file(ctx.store, FIXTURES / "purchases.csv")
+    rep["signals"] = registry.signals(ctx)
     return rep
 
 
 def create_app(store: Storage, gws: dict, first_run_seed: bool = False) -> FastAPI:
     ctx = Ctx(store, gws)
+    app = FastAPI(title="EXPIM — управленческая аналитика (прототип)", version="0.3.0")
+    app.state.ctx = ctx
+    for r in registry.routers(ctx):  # сначала модули: автоматизация подписывается на события до первых данных
+        app.include_router(r)
     if first_run_seed and store.count() == 0:
         seed(ctx)
-    app = FastAPI(title="EXPIM — управленческая аналитика (прототип)", version="0.2.0")
-    app.state.ctx = ctx
 
     @app.get("/api/health")
     def health():
@@ -46,7 +49,9 @@ def create_app(store: Storage, gws: dict, first_run_seed: bool = False) -> FastA
         """Загрузить карточки и операции с площадок за период. Повтор — без дублей."""
         if day_from > day_to:
             raise HTTPException(422, "from позже to")
-        return sync(store, gws, day_from, day_to)
+        rep = sync(store, gws, day_from, day_to)
+        rep["signals"] = registry.signals(ctx)
+        return rep
 
     @app.post("/api/import")
     async def upload(file: UploadFile):
@@ -59,8 +64,6 @@ def create_app(store: Storage, gws: dict, first_run_seed: bool = False) -> FastA
             except ValueError as e:
                 raise HTTPException(422, str(e))
 
-    for r in registry.routers(ctx):
-        app.include_router(r)
     return app
 
 

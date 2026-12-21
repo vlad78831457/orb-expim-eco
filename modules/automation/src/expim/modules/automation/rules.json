@@ -1,0 +1,16 @@
+[
+  {"id": "new-product-watch", "on": "catalog.new_product", "role": "analyst",
+   "title": "Новый товар {name} ({sku}): следить за продажами, маржой и остатком", "results": ["докупить", "поменять SEO", "ничего"]},
+  {"id": "new-product-publish", "on": "catalog.new_product", "role": "sales",
+   "title": "Выложить {name} ({sku}) на площадки: {missing}", "results": []},
+  {"id": "running-out", "on": "inventory.running_out", "role": "analyst",
+   "title": "{name} на {mp} кончается: {stock} шт, хватит на {days_text}. Докупить?", "results": ["докупить", "не докупать"]},
+  {"id": "overstock", "on": "inventory.overstock", "role": "analyst",
+   "title": "{name} на {mp} залежался: {stock} шт ({days_text})", "results": ["поменять SEO", "ничего"]},
+  {"id": "loss", "on": "efficiency.loss", "role": "analyst",
+   "title": "{name} на {mp} в убытке {margin} ₽ — разобрать", "results": ["поменять SEO", "не докупать", "ничего"]},
+  {"id": "restock", "on": "task.done", "when": {"role": "analyst", "result": "докупить"}, "role": "buyer",
+   "title": "Докупить {name} ({sku}){qty_text}{note_text}", "results": []},
+  {"id": "seo", "on": "task.done", "when": {"role": "analyst", "result": "поменять SEO"}, "role": "sales",
+   "title": "Поменять SEO карточки {name} ({sku}){mp_text}{note_text}", "results": []}
+]

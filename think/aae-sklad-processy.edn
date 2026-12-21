@@ -1,0 +1,4 @@
+[{:id :aae/raw :ts "2026-12-21" :pillar [:raw] :kind :canon :status :active
+  :summary "Директор: склад; лёгкая автоматизация (новый товар → аналитик, продажник; аналитик → закупщик, SEO); ключи — мок; структура в md+mermaid"}
+ {:id :aae/d-structure-doc :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active :depends-on [:aae/raw]
+  :summary "docs/STRUCTURE.md — три среза: приложение, бизнес, аналитика; схемы mermaid"}]

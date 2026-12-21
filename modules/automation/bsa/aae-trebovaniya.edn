@@ -1,0 +1,21 @@
+;; Модуль automation — лёгкая автоматизация процессов.
+[{:id :aae/r-new-product :class :business :source :said :from "aae-direktor"
+  :summary "Новый товар → задачи аналитику (следить) и продажнику (выложить на площадки, где нет карточки)"
+  :checks ["test_engine.py::test_director_chain_new_product" "test_api.py::test_new_product_to_buyer_over_http"]}
+ {:id :aae/r-analyst-buyer :class :business :source :said :from "aae-direktor"
+  :summary "Аналитик решил «докупить» → задача закупщику (с количеством от склада и заметкой аналитика)"
+  :checks ["test_engine.py::test_director_chain_new_product" "test_engine.py::test_running_out_reorder_qty_to_buyer"]}
+ {:id :aae/r-analyst-seo :class :business :source :said :from "aae-direktor"
+  :summary "Аналитик решил «поменять SEO» → задача продажнику"
+  :checks ["test_engine.py::test_analyst_seo_goes_to_sales"]}
+ {:id :aae/r-signals :class :business :source :inferred :from "aae-direktor"
+  :summary "Сигналы в данных сами ставят задачи: кончается, залежался, убыток; повтор сигнала задачу не дублирует"
+  :checks ["test_engine.py::test_no_duplicate_open_task_on_repeat_signal" "api/tests/test_app.py::test_first_run_raises_tasks_from_signals"]}
+ {:id :aae/r-rules-data :class :system :source :inferred :from "aae-direktor"
+  :summary "Правила — данные (rules.json), проверяются: роль, поля шаблона, повтор id"
+  :checks ["test_engine.py::test_rules_file_valid_and_bad_rules_caught"]}
+ {:id :aae/r-done-guard :class :system :source :inferred :from "aae-direktor"
+  :summary "Закрыть задачу можно один раз и только с итогом из её вариантов"
+  :checks ["test_engine.py::test_done_guards" "test_api.py::test_bad_requests"]}
+ {:id :aae/r-deadlines :class :business :source :inferred :from "aae-direktor"
+  :summary "Сроки, исполнитель вместо роли, уведомления, расписание сигналов (пожелание)"}]

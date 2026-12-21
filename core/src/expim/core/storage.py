@@ -3,7 +3,7 @@
 from datetime import date
 from typing import Protocol
 
-from .contracts import Fact, Listing, Product
+from .contracts import Event, Fact, Listing, Product, Task
 
 
 class FactStore(Protocol):
@@ -21,5 +21,16 @@ class CatalogStore(Protocol):
     def listings(self, mp: str | None = None) -> list[Listing]: ...
 
 
-class Storage(FactStore, CatalogStore, Protocol):
+class WorkStore(Protocol):
+    """События и задачи — для автоматизации процессов."""
+    def add_event(self, e: Event) -> int | None: ...
+    def events(self, limit: int = 100) -> list[dict]: ...
+    def add_task(self, t: Task) -> int: ...
+    def tasks(self, role: str | None = None, status: str | None = None) -> list[Task]: ...
+    def task(self, task_id: int) -> Task | None: ...
+    def open_topic(self, topic: str) -> bool: ...
+    def close_task(self, task_id: int, result: str | None, note: str | None) -> bool: ...
+
+
+class Storage(FactStore, CatalogStore, WorkStore, Protocol):
     pass

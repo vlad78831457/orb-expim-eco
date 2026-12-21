@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from expim.core.contracts import Fact
 
 LOW_MARGIN = 0.10  # ниже 10 % маржи к выручке — «низкая»
+READS = ("sale", "return", "commission", "logistics")  # остатки (stock) и будущие виды фактов — не читает
 
 
 @dataclass
@@ -72,7 +73,7 @@ def efficiency(facts: list[Fact], names: dict[str, str], by_mp: bool = True) -> 
     costs = unit_costs(facts)
     rows: dict[tuple[str, str], Row] = {}
     for f in facts:
-        if f.kind == "purchase":
+        if f.kind not in READS:  # остатки и будущие виды фактов модуль не читает
             continue
         key = (f.sku, f.mp if by_mp else "all")
         row = rows.setdefault(key, Row(f.sku, names.get(f.sku, f.sku), key[1], unit_cost=costs.get(f.sku)))
