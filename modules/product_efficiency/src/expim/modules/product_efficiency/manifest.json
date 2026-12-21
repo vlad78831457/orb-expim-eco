@@ -1,0 +1,11 @@
+{
+  "id": "product_efficiency",
+  "name": "Эффективность товаров",
+  "version": "0.2.0",
+  "summary": "Юнит-экономика по товару и площадке: выручка, комиссия, логистика, себестоимость, маржа, ROI; «почему так»",
+  "depends": ["catalog"],
+  "reads": ["sale", "return", "commission", "logistics", "purchase", "listings.sku"],
+  "writes": [],
+  "api": ["GET /api/products/efficiency", "GET /api/products/efficiency.csv", "GET /api/products/{sku}/explain"],
+  "next": ["склад: остатки и оборачиваемость", "закупки: план по скорости продаж", "ассистент: вопросы собственника по данным модулей"]
+}

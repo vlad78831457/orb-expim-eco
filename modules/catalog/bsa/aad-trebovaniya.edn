@@ -1,0 +1,13 @@
+;; Модуль catalog — требования. Зачем: Ozon в операциях даёт свой sku, WB — nmID; без каталога товары площадок не сводятся.
+[{:id :aad/r-one-product :class :business :source :inferred :from "aad-direktor"
+  :summary "Один товар — карточки на всех площадках; видно, где карточки нет"
+  :checks ["test_service.py::test_overview_shows_missing_marketplace" "test_api.py::test_catalog_overview"]}
+ {:id :aad/r-barcode :class :business :source :inferred :from "aad-direktor"
+  :summary "Карточка без связи с закупаемым товаром — расхождение; общий штрихкод — предложение связать"
+  :checks ["test_service.py::test_issue_suggests_link_by_barcode" "test_service.py::test_no_suggestion_without_shared_barcode"]}
+ {:id :aad/r-link-retro :class :system :source :inferred :from "aad-direktor"
+  :summary "Связь применяется при чтении: журнал не меняется, прошлые отчёты исправляются сразу"
+  :checks ["test_api.py::test_link_by_barcode_fixes_cost_retroactively" "test_service.py::test_resolve_maps_marketplace_article_not_purchases"]}
+ {:id :aad/r-link-guard :class :system :source :inferred :from "aad-direktor"
+  :summary "Связать можно только существующую карточку с существующим товаром"
+  :checks ["test_api.py::test_link_rejects_unknown"]}]

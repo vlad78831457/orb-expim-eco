@@ -1,0 +1,45 @@
+"""Контрактные тесты хранилища: любая реализация storage (сейчас SQLite, потом Postgres) обязана их пройти."""
+import sqlite3
+from datetime import date
+
+import pytest
+
+from expim.core.contracts import Fact, Listing, Product
+from expim.core.sqlite import SqliteStorage, migrate
+
+
+def F(src, day=1, mp="ozon", kind="sale"):
+    return Fact(date(2026, 11, day), kind, "A", 1, 100.0, None if kind == "purchase" else mp, src)
+
+
+def test_ledger_append_only_and_idempotent(store):
+    assert store.append([F("t:1"), F("t:2")]) == 2
+    assert store.append([F("t:1")]) == 0, "тот же source — без дубля"
+    for sql in ("DELETE FROM facts", "UPDATE facts SET amount = 0"):
+        with pytest.raises(Exception, match="только дописывается"):
+            store.db.execute(sql)
+
+
+def test_filters_keep_purchases(store):
+    store.append([F("p", day=1, kind="purchase"), F("o", day=10), F("w", day=20, mp="wb")])
+    assert {f.source for f in store.facts(mp="wb")} == {"p", "w"}, "закупки нужны любому срезу по площадке"
+    assert {f.source for f in store.facts(day_from=date(2026, 11, 15))} == {"p", "w"}
+    assert {f.source for f in store.facts(day_to=date(2026, 11, 15))} == {"p", "o"}
+
+
+def test_listing_link_survives_reload_and_gives_alias(store):
+    store.upsert_products([Product("LMP-12", "Лампа")])
+    store.upsert_listings([Listing("wb", "210012", "LMP12", "Лампа", ("46",))])
+    assert store.aliases() == {}
+    assert store.link("wb", "210012", "LMP-12") and not store.link("wb", "nope", "LMP-12")
+    store.upsert_listings([Listing("wb", "210012", "LMP12", "Лампа (новое имя)", ("46",))])
+    assert store.aliases() == {("wb", "LMP12"): "LMP-12"}, "повторная загрузка карточек не затирает связь"
+    assert store.listings("wb")[0].title == "Лампа (новое имя)"
+
+
+def test_migrations_once_and_schema_required(tmp_path):
+    db = sqlite3.connect(str(tmp_path / "x.db"))
+    assert migrate(db) and migrate(db) == [], "повторный запуск миграций ничего не делает"
+    with pytest.raises(RuntimeError, match="не подготовлена"):
+        SqliteStorage(tmp_path / "empty.db", auto_migrate=False)
+    assert SqliteStorage(tmp_path / "x.db", auto_migrate=False).count() == 0

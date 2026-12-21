@@ -1,0 +1,4308 @@
+{
+ "products": [
+  {
+   "product_id": 900,
+   "offer_id": "KET-01",
+   "name": "Чайник стеклянный 1,7 л",
+   "sku": 1500011,
+   "barcodes": [
+    "4600000000011"
+   ]
+  },
+  {
+   "product_id": 901,
+   "offer_id": "BOT-05",
+   "name": "Бутылка спортивная 0,7 л",
+   "sku": 1500055,
+   "barcodes": [
+    "4600000000055"
+   ]
+  },
+  {
+   "product_id": 902,
+   "offer_id": "LMP-12",
+   "name": "Лампа настольная LED",
+   "sku": 1500122,
+   "barcodes": [
+    "4600000000122"
+   ]
+  },
+  {
+   "product_id": 903,
+   "offer_id": "TOW-03",
+   "name": "Полотенце махровое 70×140",
+   "sku": 1500033,
+   "barcodes": [
+    "4600000000033"
+   ]
+  },
+  {
+   "product_id": 904,
+   "offer_id": "MAT-20",
+   "name": "Коврик для йоги 6 мм",
+   "sku": 1500200,
+   "barcodes": [
+    "4600000000200"
+   ]
+  },
+  {
+   "product_id": 905,
+   "offer_id": "CUP-07",
+   "name": "Кружка термо 350 мл",
+   "sku": 1500077,
+   "barcodes": [
+    "4600000000077"
+   ]
+  }
+ ],
+ "operations": [
+  {
+   "operation_id": 70000001,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-01 00:00:00",
+   "accruals_for_sale": 1990,
+   "sale_commission": -298.5,
+   "amount": 1571.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000001-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -120
+    }
+   ]
+  },
+  {
+   "operation_id": 70000002,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-01 00:00:00",
+   "accruals_for_sale": 1770,
+   "sale_commission": -318.6,
+   "amount": 1166.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000002-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -285
+    }
+   ]
+  },
+  {
+   "operation_id": 70000003,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-01 00:00:00",
+   "accruals_for_sale": 9960,
+   "sale_commission": -1593.6,
+   "amount": 7326.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000003-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -1040
+    }
+   ]
+  },
+  {
+   "operation_id": 70000004,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-01 00:00:00",
+   "accruals_for_sale": 890,
+   "sale_commission": -151.3,
+   "amount": 428.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000004-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -310
+    }
+   ]
+  },
+  {
+   "operation_id": 70000005,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-01 00:00:00",
+   "accruals_for_sale": 2970,
+   "sale_commission": -445.5,
+   "amount": 2314.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000005-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -210
+    }
+   ]
+  },
+  {
+   "operation_id": 70000006,
+   "operation_type": "OperationMarketplaceServiceStorage",
+   "operation_date": "2026-11-01 00:00:00",
+   "accruals_for_sale": 0,
+   "sale_commission": 0,
+   "amount": -350,
+   "type": "services",
+   "items": [],
+   "services": []
+  },
+  {
+   "operation_id": 70000007,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-02 00:00:00",
+   "accruals_for_sale": 1180,
+   "sale_commission": -212.4,
+   "amount": 777.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000007-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -190
+    }
+   ]
+  },
+  {
+   "operation_id": 70000008,
+   "operation_type": "ClientReturnAgentOperation",
+   "operation_date": "2026-11-02 00:00:00",
+   "accruals_for_sale": -590,
+   "sale_commission": 0,
+   "amount": -685,
+   "type": "returns",
+   "posting": {
+    "posting_number": "070000008-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemReturnFlowLogistic",
+     "price": -95
+    }
+   ]
+  },
+  {
+   "operation_id": 70000009,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-02 00:00:00",
+   "accruals_for_sale": 690,
+   "sale_commission": -117.3,
+   "amount": 487.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000009-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -85
+    }
+   ]
+  },
+  {
+   "operation_id": 70000010,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-02 00:00:00",
+   "accruals_for_sale": 890,
+   "sale_commission": -151.3,
+   "amount": 428.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000010-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -310
+    }
+   ]
+  },
+  {
+   "operation_id": 70000011,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-02 00:00:00",
+   "accruals_for_sale": 3960,
+   "sale_commission": -594.0,
+   "amount": 3086.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000011-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -280
+    }
+   ]
+  },
+  {
+   "operation_id": 70000012,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-03 00:00:00",
+   "accruals_for_sale": 1770,
+   "sale_commission": -318.6,
+   "amount": 1166.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000012-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -285
+    }
+   ]
+  },
+  {
+   "operation_id": 70000013,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-03 00:00:00",
+   "accruals_for_sale": 7470,
+   "sale_commission": -1195.2,
+   "amount": 5494.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000013-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -780
+    }
+   ]
+  },
+  {
+   "operation_id": 70000014,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-03 00:00:00",
+   "accruals_for_sale": 1380,
+   "sale_commission": -234.6,
+   "amount": 975.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000014-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -170
+    }
+   ]
+  },
+  {
+   "operation_id": 70000015,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-04 00:00:00",
+   "accruals_for_sale": 7960,
+   "sale_commission": -1194.0,
+   "amount": 6286.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000015-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -480
+    }
+   ]
+  },
+  {
+   "operation_id": 70000016,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-04 00:00:00",
+   "accruals_for_sale": 2360,
+   "sale_commission": -424.8,
+   "amount": 1555.2,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000016-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -380
+    }
+   ]
+  },
+  {
+   "operation_id": 70000017,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-04 00:00:00",
+   "accruals_for_sale": 4980,
+   "sale_commission": -796.8,
+   "amount": 3663.2,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000017-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -520
+    }
+   ]
+  },
+  {
+   "operation_id": 70000018,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-04 00:00:00",
+   "accruals_for_sale": 690,
+   "sale_commission": -117.3,
+   "amount": 487.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000018-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -85
+    }
+   ]
+  },
+  {
+   "operation_id": 70000019,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-04 00:00:00",
+   "accruals_for_sale": 1780,
+   "sale_commission": -302.6,
+   "amount": 857.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000019-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -620
+    }
+   ]
+  },
+  {
+   "operation_id": 70000020,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-04 00:00:00",
+   "accruals_for_sale": 990,
+   "sale_commission": -148.5,
+   "amount": 771.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000020-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -70
+    }
+   ]
+  },
+  {
+   "operation_id": 70000021,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-05 00:00:00",
+   "accruals_for_sale": 1990,
+   "sale_commission": -298.5,
+   "amount": 1571.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000021-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -120
+    }
+   ]
+  },
+  {
+   "operation_id": 70000022,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-05 00:00:00",
+   "accruals_for_sale": 1770,
+   "sale_commission": -318.6,
+   "amount": 1166.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000022-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -285
+    }
+   ]
+  },
+  {
+   "operation_id": 70000023,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-05 00:00:00",
+   "accruals_for_sale": 2490,
+   "sale_commission": -398.4,
+   "amount": 1831.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000023-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -260
+    }
+   ]
+  },
+  {
+   "operation_id": 70000024,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-05 00:00:00",
+   "accruals_for_sale": 2070,
+   "sale_commission": -351.9,
+   "amount": 1463.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000024-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -255
+    }
+   ]
+  },
+  {
+   "operation_id": 70000025,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-05 00:00:00",
+   "accruals_for_sale": 1780,
+   "sale_commission": -302.6,
+   "amount": 857.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000025-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -620
+    }
+   ]
+  },
+  {
+   "operation_id": 70000026,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-06 00:00:00",
+   "accruals_for_sale": 1990,
+   "sale_commission": -298.5,
+   "amount": 1571.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000026-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -120
+    }
+   ]
+  },
+  {
+   "operation_id": 70000027,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-06 00:00:00",
+   "accruals_for_sale": 590,
+   "sale_commission": -106.2,
+   "amount": 388.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000027-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -95
+    }
+   ]
+  },
+  {
+   "operation_id": 70000028,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-06 00:00:00",
+   "accruals_for_sale": 2490,
+   "sale_commission": -398.4,
+   "amount": 1831.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000028-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -260
+    }
+   ]
+  },
+  {
+   "operation_id": 70000029,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-06 00:00:00",
+   "accruals_for_sale": 690,
+   "sale_commission": -117.3,
+   "amount": 487.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000029-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -85
+    }
+   ]
+  },
+  {
+   "operation_id": 70000030,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-06 00:00:00",
+   "accruals_for_sale": 1780,
+   "sale_commission": -302.6,
+   "amount": 857.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000030-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -620
+    }
+   ]
+  },
+  {
+   "operation_id": 70000031,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-06 00:00:00",
+   "accruals_for_sale": 2970,
+   "sale_commission": -445.5,
+   "amount": 2314.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000031-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -210
+    }
+   ]
+  },
+  {
+   "operation_id": 70000032,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-07 00:00:00",
+   "accruals_for_sale": 7960,
+   "sale_commission": -1194.0,
+   "amount": 6286.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000032-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -480
+    }
+   ]
+  },
+  {
+   "operation_id": 70000033,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-07 00:00:00",
+   "accruals_for_sale": 2760,
+   "sale_commission": -469.2,
+   "amount": 1950.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000033-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -340
+    }
+   ]
+  },
+  {
+   "operation_id": 70000034,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-07 00:00:00",
+   "accruals_for_sale": 890,
+   "sale_commission": -151.3,
+   "amount": 428.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000034-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -310
+    }
+   ]
+  },
+  {
+   "operation_id": 70000035,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-07 00:00:00",
+   "accruals_for_sale": 990,
+   "sale_commission": -148.5,
+   "amount": 771.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000035-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -70
+    }
+   ]
+  },
+  {
+   "operation_id": 70000036,
+   "operation_type": "ClientReturnAgentOperation",
+   "operation_date": "2026-11-07 00:00:00",
+   "accruals_for_sale": -990,
+   "sale_commission": 0,
+   "amount": -1060,
+   "type": "returns",
+   "posting": {
+    "posting_number": "070000036-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemReturnFlowLogistic",
+     "price": -70
+    }
+   ]
+  },
+  {
+   "operation_id": 70000037,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-08 00:00:00",
+   "accruals_for_sale": 5970,
+   "sale_commission": -895.5,
+   "amount": 4714.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000037-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -360
+    }
+   ]
+  },
+  {
+   "operation_id": 70000038,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-08 00:00:00",
+   "accruals_for_sale": 1180,
+   "sale_commission": -212.4,
+   "amount": 777.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000038-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -190
+    }
+   ]
+  },
+  {
+   "operation_id": 70000039,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-08 00:00:00",
+   "accruals_for_sale": 2490,
+   "sale_commission": -398.4,
+   "amount": 1831.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000039-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -260
+    }
+   ]
+  },
+  {
+   "operation_id": 70000040,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-08 00:00:00",
+   "accruals_for_sale": 2070,
+   "sale_commission": -351.9,
+   "amount": 1463.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000040-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -255
+    }
+   ]
+  },
+  {
+   "operation_id": 70000041,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-08 00:00:00",
+   "accruals_for_sale": 3560,
+   "sale_commission": -605.2,
+   "amount": 1714.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000041-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -1240
+    }
+   ]
+  },
+  {
+   "operation_id": 70000042,
+   "operation_type": "OperationMarketplaceServiceStorage",
+   "operation_date": "2026-11-08 00:00:00",
+   "accruals_for_sale": 0,
+   "sale_commission": 0,
+   "amount": -350,
+   "type": "services",
+   "items": [],
+   "services": []
+  },
+  {
+   "operation_id": 70000043,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-09 00:00:00",
+   "accruals_for_sale": 590,
+   "sale_commission": -106.2,
+   "amount": 388.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000043-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -95
+    }
+   ]
+  },
+  {
+   "operation_id": 70000044,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-09 00:00:00",
+   "accruals_for_sale": 2490,
+   "sale_commission": -398.4,
+   "amount": 1831.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000044-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -260
+    }
+   ]
+  },
+  {
+   "operation_id": 70000045,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-09 00:00:00",
+   "accruals_for_sale": 1380,
+   "sale_commission": -234.6,
+   "amount": 975.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000045-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -170
+    }
+   ]
+  },
+  {
+   "operation_id": 70000046,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-09 00:00:00",
+   "accruals_for_sale": 1980,
+   "sale_commission": -297.0,
+   "amount": 1543.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000046-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -140
+    }
+   ]
+  },
+  {
+   "operation_id": 70000047,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-10 00:00:00",
+   "accruals_for_sale": 3980,
+   "sale_commission": -597.0,
+   "amount": 3143.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000047-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -240
+    }
+   ]
+  },
+  {
+   "operation_id": 70000048,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-10 00:00:00",
+   "accruals_for_sale": 1180,
+   "sale_commission": -212.4,
+   "amount": 777.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000048-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -190
+    }
+   ]
+  },
+  {
+   "operation_id": 70000049,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-10 00:00:00",
+   "accruals_for_sale": 7470,
+   "sale_commission": -1195.2,
+   "amount": 5494.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000049-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -780
+    }
+   ]
+  },
+  {
+   "operation_id": 70000050,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-10 00:00:00",
+   "accruals_for_sale": 2070,
+   "sale_commission": -351.9,
+   "amount": 1463.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000050-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -255
+    }
+   ]
+  },
+  {
+   "operation_id": 70000051,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-10 00:00:00",
+   "accruals_for_sale": 2670,
+   "sale_commission": -453.9,
+   "amount": 1286.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000051-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -930
+    }
+   ]
+  },
+  {
+   "operation_id": 70000052,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-11 00:00:00",
+   "accruals_for_sale": 2360,
+   "sale_commission": -424.8,
+   "amount": 1555.2,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000052-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -380
+    }
+   ]
+  },
+  {
+   "operation_id": 70000053,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-11 00:00:00",
+   "accruals_for_sale": 2490,
+   "sale_commission": -398.4,
+   "amount": 1831.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000053-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -260
+    }
+   ]
+  },
+  {
+   "operation_id": 70000054,
+   "operation_type": "ClientReturnAgentOperation",
+   "operation_date": "2026-11-11 00:00:00",
+   "accruals_for_sale": -690,
+   "sale_commission": 0,
+   "amount": -775,
+   "type": "returns",
+   "posting": {
+    "posting_number": "070000054-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemReturnFlowLogistic",
+     "price": -85
+    }
+   ]
+  },
+  {
+   "operation_id": 70000055,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-11 00:00:00",
+   "accruals_for_sale": 3560,
+   "sale_commission": -605.2,
+   "amount": 1714.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000055-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -1240
+    }
+   ]
+  },
+  {
+   "operation_id": 70000056,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-11 00:00:00",
+   "accruals_for_sale": 3960,
+   "sale_commission": -594.0,
+   "amount": 3086.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000056-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -280
+    }
+   ]
+  },
+  {
+   "operation_id": 70000057,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-12 00:00:00",
+   "accruals_for_sale": 7960,
+   "sale_commission": -1194.0,
+   "amount": 6286.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000057-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -480
+    }
+   ]
+  },
+  {
+   "operation_id": 70000058,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-12 00:00:00",
+   "accruals_for_sale": 1770,
+   "sale_commission": -318.6,
+   "amount": 1166.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000058-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -285
+    }
+   ]
+  },
+  {
+   "operation_id": 70000059,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-12 00:00:00",
+   "accruals_for_sale": 2070,
+   "sale_commission": -351.9,
+   "amount": 1463.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000059-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -255
+    }
+   ]
+  },
+  {
+   "operation_id": 70000060,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-12 00:00:00",
+   "accruals_for_sale": 2970,
+   "sale_commission": -445.5,
+   "amount": 2314.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000060-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -210
+    }
+   ]
+  },
+  {
+   "operation_id": 70000061,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-13 00:00:00",
+   "accruals_for_sale": 1990,
+   "sale_commission": -298.5,
+   "amount": 1571.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000061-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -120
+    }
+   ]
+  },
+  {
+   "operation_id": 70000062,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-13 00:00:00",
+   "accruals_for_sale": 1180,
+   "sale_commission": -212.4,
+   "amount": 777.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000062-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -190
+    }
+   ]
+  },
+  {
+   "operation_id": 70000063,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-13 00:00:00",
+   "accruals_for_sale": 690,
+   "sale_commission": -117.3,
+   "amount": 487.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000063-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -85
+    }
+   ]
+  },
+  {
+   "operation_id": 70000064,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-13 00:00:00",
+   "accruals_for_sale": 1780,
+   "sale_commission": -302.6,
+   "amount": 857.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000064-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -620
+    }
+   ]
+  },
+  {
+   "operation_id": 70000065,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-13 00:00:00",
+   "accruals_for_sale": 2970,
+   "sale_commission": -445.5,
+   "amount": 2314.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000065-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -210
+    }
+   ]
+  },
+  {
+   "operation_id": 70000066,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-14 00:00:00",
+   "accruals_for_sale": 5970,
+   "sale_commission": -895.5,
+   "amount": 4714.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000066-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -360
+    }
+   ]
+  },
+  {
+   "operation_id": 70000067,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-14 00:00:00",
+   "accruals_for_sale": 1770,
+   "sale_commission": -318.6,
+   "amount": 1166.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000067-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -285
+    }
+   ]
+  },
+  {
+   "operation_id": 70000068,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-14 00:00:00",
+   "accruals_for_sale": 2490,
+   "sale_commission": -398.4,
+   "amount": 1831.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000068-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -260
+    }
+   ]
+  },
+  {
+   "operation_id": 70000069,
+   "operation_type": "ClientReturnAgentOperation",
+   "operation_date": "2026-11-14 00:00:00",
+   "accruals_for_sale": -2490,
+   "sale_commission": 0,
+   "amount": -2750,
+   "type": "returns",
+   "posting": {
+    "posting_number": "070000069-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemReturnFlowLogistic",
+     "price": -260
+    }
+   ]
+  },
+  {
+   "operation_id": 70000070,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-14 00:00:00",
+   "accruals_for_sale": 2760,
+   "sale_commission": -469.2,
+   "amount": 1950.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000070-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -340
+    }
+   ]
+  },
+  {
+   "operation_id": 70000071,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-14 00:00:00",
+   "accruals_for_sale": 2670,
+   "sale_commission": -453.9,
+   "amount": 1286.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000071-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -930
+    }
+   ]
+  },
+  {
+   "operation_id": 70000072,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-14 00:00:00",
+   "accruals_for_sale": 990,
+   "sale_commission": -148.5,
+   "amount": 771.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000072-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -70
+    }
+   ]
+  },
+  {
+   "operation_id": 70000073,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-15 00:00:00",
+   "accruals_for_sale": 3980,
+   "sale_commission": -597.0,
+   "amount": 3143.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000073-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -240
+    }
+   ]
+  },
+  {
+   "operation_id": 70000074,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-15 00:00:00",
+   "accruals_for_sale": 1180,
+   "sale_commission": -212.4,
+   "amount": 777.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000074-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -190
+    }
+   ]
+  },
+  {
+   "operation_id": 70000075,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-15 00:00:00",
+   "accruals_for_sale": 2760,
+   "sale_commission": -469.2,
+   "amount": 1950.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000075-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -340
+    }
+   ]
+  },
+  {
+   "operation_id": 70000076,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-15 00:00:00",
+   "accruals_for_sale": 990,
+   "sale_commission": -148.5,
+   "amount": 771.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000076-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -70
+    }
+   ]
+  },
+  {
+   "operation_id": 70000077,
+   "operation_type": "OperationMarketplaceServiceStorage",
+   "operation_date": "2026-11-15 00:00:00",
+   "accruals_for_sale": 0,
+   "sale_commission": 0,
+   "amount": -350,
+   "type": "services",
+   "items": [],
+   "services": []
+  },
+  {
+   "operation_id": 70000078,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-16 00:00:00",
+   "accruals_for_sale": 5970,
+   "sale_commission": -895.5,
+   "amount": 4714.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000078-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -360
+    }
+   ]
+  },
+  {
+   "operation_id": 70000079,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-16 00:00:00",
+   "accruals_for_sale": 1180,
+   "sale_commission": -212.4,
+   "amount": 777.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000079-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -190
+    }
+   ]
+  },
+  {
+   "operation_id": 70000080,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-16 00:00:00",
+   "accruals_for_sale": 4980,
+   "sale_commission": -796.8,
+   "amount": 3663.2,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000080-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -520
+    }
+   ]
+  },
+  {
+   "operation_id": 70000081,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-16 00:00:00",
+   "accruals_for_sale": 890,
+   "sale_commission": -151.3,
+   "amount": 428.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000081-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -310
+    }
+   ]
+  },
+  {
+   "operation_id": 70000082,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-17 00:00:00",
+   "accruals_for_sale": 3980,
+   "sale_commission": -597.0,
+   "amount": 3143.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000082-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -240
+    }
+   ]
+  },
+  {
+   "operation_id": 70000083,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-17 00:00:00",
+   "accruals_for_sale": 7470,
+   "sale_commission": -1195.2,
+   "amount": 5494.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000083-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -780
+    }
+   ]
+  },
+  {
+   "operation_id": 70000084,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-17 00:00:00",
+   "accruals_for_sale": 2760,
+   "sale_commission": -469.2,
+   "amount": 1950.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000084-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -340
+    }
+   ]
+  },
+  {
+   "operation_id": 70000085,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-17 00:00:00",
+   "accruals_for_sale": 890,
+   "sale_commission": -151.3,
+   "amount": 428.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000085-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -310
+    }
+   ]
+  },
+  {
+   "operation_id": 70000086,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-17 00:00:00",
+   "accruals_for_sale": 990,
+   "sale_commission": -148.5,
+   "amount": 771.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000086-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -70
+    }
+   ]
+  },
+  {
+   "operation_id": 70000087,
+   "operation_type": "ClientReturnAgentOperation",
+   "operation_date": "2026-11-17 00:00:00",
+   "accruals_for_sale": -990,
+   "sale_commission": 0,
+   "amount": -1060,
+   "type": "returns",
+   "posting": {
+    "posting_number": "070000087-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemReturnFlowLogistic",
+     "price": -70
+    }
+   ]
+  },
+  {
+   "operation_id": 70000088,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-18 00:00:00",
+   "accruals_for_sale": 3980,
+   "sale_commission": -597.0,
+   "amount": 3143.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000088-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -240
+    }
+   ]
+  },
+  {
+   "operation_id": 70000089,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-18 00:00:00",
+   "accruals_for_sale": 1770,
+   "sale_commission": -318.6,
+   "amount": 1166.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000089-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -285
+    }
+   ]
+  },
+  {
+   "operation_id": 70000090,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-18 00:00:00",
+   "accruals_for_sale": 2490,
+   "sale_commission": -398.4,
+   "amount": 1831.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000090-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -260
+    }
+   ]
+  },
+  {
+   "operation_id": 70000091,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-18 00:00:00",
+   "accruals_for_sale": 2070,
+   "sale_commission": -351.9,
+   "amount": 1463.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000091-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -255
+    }
+   ]
+  },
+  {
+   "operation_id": 70000092,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-18 00:00:00",
+   "accruals_for_sale": 1780,
+   "sale_commission": -302.6,
+   "amount": 857.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000092-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -620
+    }
+   ]
+  },
+  {
+   "operation_id": 70000093,
+   "operation_type": "ClientReturnAgentOperation",
+   "operation_date": "2026-11-18 00:00:00",
+   "accruals_for_sale": -890,
+   "sale_commission": 0,
+   "amount": -1200,
+   "type": "returns",
+   "posting": {
+    "posting_number": "070000093-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemReturnFlowLogistic",
+     "price": -310
+    }
+   ]
+  },
+  {
+   "operation_id": 70000094,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-18 00:00:00",
+   "accruals_for_sale": 1980,
+   "sale_commission": -297.0,
+   "amount": 1543.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000094-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -140
+    }
+   ]
+  },
+  {
+   "operation_id": 70000095,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-19 00:00:00",
+   "accruals_for_sale": 5970,
+   "sale_commission": -895.5,
+   "amount": 4714.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000095-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -360
+    }
+   ]
+  },
+  {
+   "operation_id": 70000096,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-19 00:00:00",
+   "accruals_for_sale": 2360,
+   "sale_commission": -424.8,
+   "amount": 1555.2,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000096-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -380
+    }
+   ]
+  },
+  {
+   "operation_id": 70000097,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-19 00:00:00",
+   "accruals_for_sale": 9960,
+   "sale_commission": -1593.6,
+   "amount": 7326.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000097-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -1040
+    }
+   ]
+  },
+  {
+   "operation_id": 70000098,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-19 00:00:00",
+   "accruals_for_sale": 1380,
+   "sale_commission": -234.6,
+   "amount": 975.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000098-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -170
+    }
+   ]
+  },
+  {
+   "operation_id": 70000099,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-19 00:00:00",
+   "accruals_for_sale": 890,
+   "sale_commission": -151.3,
+   "amount": 428.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000099-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -310
+    }
+   ]
+  },
+  {
+   "operation_id": 70000100,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-20 00:00:00",
+   "accruals_for_sale": 7960,
+   "sale_commission": -1194.0,
+   "amount": 6286.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000100-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -480
+    }
+   ]
+  },
+  {
+   "operation_id": 70000101,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-20 00:00:00",
+   "accruals_for_sale": 590,
+   "sale_commission": -106.2,
+   "amount": 388.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000101-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -95
+    }
+   ]
+  },
+  {
+   "operation_id": 70000102,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-20 00:00:00",
+   "accruals_for_sale": 9960,
+   "sale_commission": -1593.6,
+   "amount": 7326.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000102-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -1040
+    }
+   ]
+  },
+  {
+   "operation_id": 70000103,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-20 00:00:00",
+   "accruals_for_sale": 2070,
+   "sale_commission": -351.9,
+   "amount": 1463.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000103-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -255
+    }
+   ]
+  },
+  {
+   "operation_id": 70000104,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-20 00:00:00",
+   "accruals_for_sale": 890,
+   "sale_commission": -151.3,
+   "amount": 428.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000104-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -310
+    }
+   ]
+  },
+  {
+   "operation_id": 70000105,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-20 00:00:00",
+   "accruals_for_sale": 2970,
+   "sale_commission": -445.5,
+   "amount": 2314.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000105-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -210
+    }
+   ]
+  },
+  {
+   "operation_id": 70000106,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-21 00:00:00",
+   "accruals_for_sale": 5970,
+   "sale_commission": -895.5,
+   "amount": 4714.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000106-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -360
+    }
+   ]
+  },
+  {
+   "operation_id": 70000107,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-21 00:00:00",
+   "accruals_for_sale": 1180,
+   "sale_commission": -212.4,
+   "amount": 777.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000107-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -190
+    }
+   ]
+  },
+  {
+   "operation_id": 70000108,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-21 00:00:00",
+   "accruals_for_sale": 2490,
+   "sale_commission": -398.4,
+   "amount": 1831.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000108-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -260
+    }
+   ]
+  },
+  {
+   "operation_id": 70000109,
+   "operation_type": "ClientReturnAgentOperation",
+   "operation_date": "2026-11-21 00:00:00",
+   "accruals_for_sale": -690,
+   "sale_commission": 0,
+   "amount": -775,
+   "type": "returns",
+   "posting": {
+    "posting_number": "070000109-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemReturnFlowLogistic",
+     "price": -85
+    }
+   ]
+  },
+  {
+   "operation_id": 70000110,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-21 00:00:00",
+   "accruals_for_sale": 2670,
+   "sale_commission": -453.9,
+   "amount": 1286.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000110-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -930
+    }
+   ]
+  },
+  {
+   "operation_id": 70000111,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-21 00:00:00",
+   "accruals_for_sale": 3960,
+   "sale_commission": -594.0,
+   "amount": 3086.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000111-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -280
+    }
+   ]
+  },
+  {
+   "operation_id": 70000112,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-22 00:00:00",
+   "accruals_for_sale": 5970,
+   "sale_commission": -895.5,
+   "amount": 4714.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000112-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -360
+    }
+   ]
+  },
+  {
+   "operation_id": 70000113,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-22 00:00:00",
+   "accruals_for_sale": 590,
+   "sale_commission": -106.2,
+   "amount": 388.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000113-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -95
+    }
+   ]
+  },
+  {
+   "operation_id": 70000114,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-22 00:00:00",
+   "accruals_for_sale": 9960,
+   "sale_commission": -1593.6,
+   "amount": 7326.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000114-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -1040
+    }
+   ]
+  },
+  {
+   "operation_id": 70000115,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-22 00:00:00",
+   "accruals_for_sale": 2670,
+   "sale_commission": -453.9,
+   "amount": 1286.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000115-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -930
+    }
+   ]
+  },
+  {
+   "operation_id": 70000116,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-22 00:00:00",
+   "accruals_for_sale": 1980,
+   "sale_commission": -297.0,
+   "amount": 1543.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000116-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -140
+    }
+   ]
+  },
+  {
+   "operation_id": 70000117,
+   "operation_type": "OperationMarketplaceServiceStorage",
+   "operation_date": "2026-11-22 00:00:00",
+   "accruals_for_sale": 0,
+   "sale_commission": 0,
+   "amount": -350,
+   "type": "services",
+   "items": [],
+   "services": []
+  },
+  {
+   "operation_id": 70000118,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-23 00:00:00",
+   "accruals_for_sale": 590,
+   "sale_commission": -106.2,
+   "amount": 388.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000118-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -95
+    }
+   ]
+  },
+  {
+   "operation_id": 70000119,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-23 00:00:00",
+   "accruals_for_sale": 9960,
+   "sale_commission": -1593.6,
+   "amount": 7326.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000119-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -1040
+    }
+   ]
+  },
+  {
+   "operation_id": 70000120,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-23 00:00:00",
+   "accruals_for_sale": 690,
+   "sale_commission": -117.3,
+   "amount": 487.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000120-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -85
+    }
+   ]
+  },
+  {
+   "operation_id": 70000121,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-23 00:00:00",
+   "accruals_for_sale": 1780,
+   "sale_commission": -302.6,
+   "amount": 857.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000121-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -620
+    }
+   ]
+  },
+  {
+   "operation_id": 70000122,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-23 00:00:00",
+   "accruals_for_sale": 990,
+   "sale_commission": -148.5,
+   "amount": 771.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000122-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -70
+    }
+   ]
+  },
+  {
+   "operation_id": 70000123,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-24 00:00:00",
+   "accruals_for_sale": 3980,
+   "sale_commission": -597.0,
+   "amount": 3143.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000123-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -240
+    }
+   ]
+  },
+  {
+   "operation_id": 70000124,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-24 00:00:00",
+   "accruals_for_sale": 2360,
+   "sale_commission": -424.8,
+   "amount": 1555.2,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000124-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -380
+    }
+   ]
+  },
+  {
+   "operation_id": 70000125,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-24 00:00:00",
+   "accruals_for_sale": 2490,
+   "sale_commission": -398.4,
+   "amount": 1831.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000125-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -260
+    }
+   ]
+  },
+  {
+   "operation_id": 70000126,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-24 00:00:00",
+   "accruals_for_sale": 2760,
+   "sale_commission": -469.2,
+   "amount": 1950.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000126-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -340
+    }
+   ]
+  },
+  {
+   "operation_id": 70000127,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-24 00:00:00",
+   "accruals_for_sale": 2970,
+   "sale_commission": -445.5,
+   "amount": 2314.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000127-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -210
+    }
+   ]
+  },
+  {
+   "operation_id": 70000128,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-25 00:00:00",
+   "accruals_for_sale": 5970,
+   "sale_commission": -895.5,
+   "amount": 4714.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000128-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -360
+    }
+   ]
+  },
+  {
+   "operation_id": 70000129,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-25 00:00:00",
+   "accruals_for_sale": 590,
+   "sale_commission": -106.2,
+   "amount": 388.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000129-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -95
+    }
+   ]
+  },
+  {
+   "operation_id": 70000130,
+   "operation_type": "ClientReturnAgentOperation",
+   "operation_date": "2026-11-25 00:00:00",
+   "accruals_for_sale": -590,
+   "sale_commission": 0,
+   "amount": -685,
+   "type": "returns",
+   "posting": {
+    "posting_number": "070000130-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemReturnFlowLogistic",
+     "price": -95
+    }
+   ]
+  },
+  {
+   "operation_id": 70000131,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-25 00:00:00",
+   "accruals_for_sale": 9960,
+   "sale_commission": -1593.6,
+   "amount": 7326.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000131-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -1040
+    }
+   ]
+  },
+  {
+   "operation_id": 70000132,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-25 00:00:00",
+   "accruals_for_sale": 690,
+   "sale_commission": -117.3,
+   "amount": 487.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000132-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -85
+    }
+   ]
+  },
+  {
+   "operation_id": 70000133,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-25 00:00:00",
+   "accruals_for_sale": 1780,
+   "sale_commission": -302.6,
+   "amount": 857.4,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000133-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -620
+    }
+   ]
+  },
+  {
+   "operation_id": 70000134,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-25 00:00:00",
+   "accruals_for_sale": 990,
+   "sale_commission": -148.5,
+   "amount": 771.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000134-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -70
+    }
+   ]
+  },
+  {
+   "operation_id": 70000135,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-26 00:00:00",
+   "accruals_for_sale": 7960,
+   "sale_commission": -1194.0,
+   "amount": 6286.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000135-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -480
+    }
+   ]
+  },
+  {
+   "operation_id": 70000136,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-26 00:00:00",
+   "accruals_for_sale": 690,
+   "sale_commission": -117.3,
+   "amount": 487.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000136-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -85
+    }
+   ]
+  },
+  {
+   "operation_id": 70000137,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-26 00:00:00",
+   "accruals_for_sale": 890,
+   "sale_commission": -151.3,
+   "amount": 428.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000137-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -310
+    }
+   ]
+  },
+  {
+   "operation_id": 70000138,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-26 00:00:00",
+   "accruals_for_sale": 2970,
+   "sale_commission": -445.5,
+   "amount": 2314.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000138-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -210
+    }
+   ]
+  },
+  {
+   "operation_id": 70000139,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-27 00:00:00",
+   "accruals_for_sale": 7960,
+   "sale_commission": -1194.0,
+   "amount": 6286.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000139-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    },
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -480
+    }
+   ]
+  },
+  {
+   "operation_id": 70000140,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-27 00:00:00",
+   "accruals_for_sale": 1180,
+   "sale_commission": -212.4,
+   "amount": 777.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000140-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -190
+    }
+   ]
+  },
+  {
+   "operation_id": 70000141,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-27 00:00:00",
+   "accruals_for_sale": 7470,
+   "sale_commission": -1195.2,
+   "amount": 5494.8,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000141-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -780
+    }
+   ]
+  },
+  {
+   "operation_id": 70000142,
+   "operation_type": "ClientReturnAgentOperation",
+   "operation_date": "2026-11-27 00:00:00",
+   "accruals_for_sale": -2490,
+   "sale_commission": 0,
+   "amount": -2750,
+   "type": "returns",
+   "posting": {
+    "posting_number": "070000142-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemReturnFlowLogistic",
+     "price": -260
+    }
+   ]
+  },
+  {
+   "operation_id": 70000143,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-27 00:00:00",
+   "accruals_for_sale": 2070,
+   "sale_commission": -351.9,
+   "amount": 1463.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000143-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    },
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -255
+    }
+   ]
+  },
+  {
+   "operation_id": 70000144,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-27 00:00:00",
+   "accruals_for_sale": 1980,
+   "sale_commission": -297.0,
+   "amount": 1543.0,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000144-0001-1"
+   },
+   "items": [
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    },
+    {
+     "name": "Кружка термо 350 мл",
+     "sku": 1500077
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -140
+    }
+   ]
+  },
+  {
+   "operation_id": 70000145,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-28 00:00:00",
+   "accruals_for_sale": 1990,
+   "sale_commission": -298.5,
+   "amount": 1571.5,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000145-0001-1"
+   },
+   "items": [
+    {
+     "name": "Чайник стеклянный 1,7 л",
+     "sku": 1500011
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -120
+    }
+   ]
+  },
+  {
+   "operation_id": 70000146,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-28 00:00:00",
+   "accruals_for_sale": 1180,
+   "sale_commission": -212.4,
+   "amount": 777.6,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000146-0001-1"
+   },
+   "items": [
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    },
+    {
+     "name": "Бутылка спортивная 0,7 л",
+     "sku": 1500055
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -190
+    }
+   ]
+  },
+  {
+   "operation_id": 70000147,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-28 00:00:00",
+   "accruals_for_sale": 4980,
+   "sale_commission": -796.8,
+   "amount": 3663.2,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000147-0001-1"
+   },
+   "items": [
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    },
+    {
+     "name": "Лампа настольная LED",
+     "sku": 1500122
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -520
+    }
+   ]
+  },
+  {
+   "operation_id": 70000148,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-28 00:00:00",
+   "accruals_for_sale": 690,
+   "sale_commission": -117.3,
+   "amount": 487.7,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000148-0001-1"
+   },
+   "items": [
+    {
+     "name": "Полотенце махровое 70×140",
+     "sku": 1500033
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -85
+    }
+   ]
+  },
+  {
+   "operation_id": 70000149,
+   "operation_type": "OperationAgentDeliveredToCustomer",
+   "operation_date": "2026-11-28 00:00:00",
+   "accruals_for_sale": 2670,
+   "sale_commission": -453.9,
+   "amount": 1286.1,
+   "type": "orders",
+   "posting": {
+    "posting_number": "070000149-0001-1"
+   },
+   "items": [
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    },
+    {
+     "name": "Коврик для йоги 6 мм",
+     "sku": 1500200
+    }
+   ],
+   "services": [
+    {
+     "name": "MarketplaceServiceItemDirectFlowLogistic",
+     "price": -930
+    }
+   ]
+  }
+ ]
+}

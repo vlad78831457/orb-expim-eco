@@ -15,8 +15,8 @@
 (defn as-vec [x] (cond (nil? x) [] (coll? x) (vec x) :else [x]))
 
 (defn load-files []
-  (for [f (sort (map str (fs/glob (str root "/think") "*.edn")))]
-    {:file (str (fs/file-name f)) :data (edn/read-string (slurp f))}))
+  (for [f (sort (map str (fs/glob root "{think,*/think,modules/*/think}/*.edn")))]
+    {:file (str (fs/relativize root f)) :data (edn/read-string (slurp f))}))
 
 (defn nodes [files]
   (for [{:keys [file data]} files :when (vector? data), n data] (assoc n ::file file)))
@@ -30,14 +30,14 @@
            :when (not (or (vector? data) (legacy file)))]
        (str file ": нужен вектор узлов"))
      (for [{:keys [file]} files
-           :when (and (not (legacy file)) (not (re-matches #"[a-z]{3}-[a-z0-9-]+\.edn" file)))]
+           :when (and (not (legacy file)) (not (re-matches #"[a-z]{3}-[a-z0-9-]+\.edn" (str (fs/file-name file)))))]
        (str file ": имя — <индекс из трёх букв>-<суть>.edn"))
      (for [[id c] (frequencies (map :id ns)) :when (> c 1)] (str "повтор " id))
      (for [n ns
            msg (concat
                 [(when-not (keyword? (:id n)) "нет :id")
                  (when (and (keyword? (:id n))
-                            (not= (namespace (:id n)) (first (str/split (::file n) #"-"))))
+                            (not= (namespace (:id n)) (first (str/split (str (fs/file-name (::file n))) #"-"))))
                    ":id — :<индекс файла>/<суть>")
                  (when-not (re-matches #"\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?" (str (:ts n))) ":ts не ГГГГ-ММ-ДД")
                  (when-not (kinds (:kind n)) (str ":kind " (:kind n) " не из " (sort kinds)))
@@ -66,7 +66,7 @@
 
 (let [files (load-files), ps (problems files)]
   (if (some #{"--check"} *command-line-args*)
-    (do (doseq [p ps] (println (str "FAIL: think/" p)))
+    (do (doseq [p ps] (println (str "FAIL: " p)))
         (System/exit (if (seq ps) 1 0)))
     (let [ns (nodes files)]
       (println (str "# orb-expim-eco — открытое (узлов " (count ns) "; документов до формата: "

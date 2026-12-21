@@ -1,0 +1,15 @@
+body{font:14px/1.4 system-ui,sans-serif;margin:0;background:#f6f7f9;color:#1d2330}
+header{padding:10px 20px;background:#1d2330;color:#fff;display:flex;gap:18px;align-items:center}
+header h1{font-size:17px;margin:0} header a{color:#9cf;margin-left:auto}
+nav button{background:none;border:0;color:#cfd6e4;font:inherit;padding:6px 10px;cursor:pointer;border-radius:6px}
+nav button.on{background:#38415a;color:#fff}
+main{padding:16px 20px} .bar{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.tiles{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.tile,.card{background:#fff;border-radius:8px;padding:10px 14px;box-shadow:0 1px 2px #0001} .tile{min-width:150px}
+.tile b{display:block;font-size:20px} .card{margin-top:14px}
+table{border-collapse:collapse;width:100%;background:#fff;box-shadow:0 1px 2px #0001}
+th,td{padding:6px 8px;border-bottom:1px solid #eceef2;text-align:right;white-space:nowrap}
+th{cursor:pointer;background:#fafbfc;position:sticky;top:0}
+td:nth-child(-n+3),th:nth-child(-n+3){text-align:left}
+tr.loss{background:#fdecec} tr.low{background:#fff7e0} tr.nocost{color:#888} tbody tr:hover{outline:1px solid #9ab}
+.err{color:#b00} .miss{color:#b00} .issues li{margin:4px 0} small{color:#667} .mods{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}

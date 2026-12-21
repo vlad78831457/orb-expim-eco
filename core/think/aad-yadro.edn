@@ -1,0 +1,8 @@
+;; Ядро: общие данные и хранилище за интерфейсом.
+[{:id :aad/d-storage-iface :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "Модули зависят от storage.Storage, не от SQLite. Postgres — вторая реализация по тем же контрактным тестам core/tests/test_storage.py"
+  :why "Директор: «sqlite легко, отдельно, интерфейсы как postgres». SQLite запускается без сервера; Postgres понадобится при нескольких пользователях и записи из многих процессов"}
+ {:id :aad/d-schema-db :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "Схема — только в db/migrations; служба db применяет и выходит; api открывает готовую базу и отказывается от пустой"}
+ {:id :aad/t-postgres :ts "2026-12-21" :pillar [:plan] :kind :tail :status :open :depends-on [:aad/d-storage-iface]
+  :summary "PostgresStorage + db/migrations/postgres + прогон контрактных тестов на обеих реализациях"}]

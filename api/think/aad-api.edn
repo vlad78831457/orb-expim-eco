@@ -1,0 +1,2 @@
+[{:id :aad/d-controllers :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "Контроллер — только HTTP; у модуля свой api.py с router(ctx); app.py собирает из реестра манифестов, сам модулей не знает"}]

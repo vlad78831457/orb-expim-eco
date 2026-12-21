@@ -1,0 +1,4 @@
+[{:id :aad/d-web :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "React + TypeScript (Vite), отдельный контейнер nginx, /api — прокси на api. Страница на модуль; типы ответов — lib/types.ts"}
+ {:id :aad/t-web-e2e :ts "2026-12-21" :pillar [:plan] :kind :tail :status :open
+  :summary "Проверка страниц в браузере (Playwright) — по вехе, когда модулей станет больше"}]

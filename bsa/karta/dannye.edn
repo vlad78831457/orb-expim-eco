@@ -1,0 +1,15 @@
+;; Общие данные — договор между частями. Читают несколько модулей; меняются только миграцией (db/migrations).
+;; :есть — уже в core/src/expim/core/contracts.py и в схеме; :план — понадобится модулю из bsa/karta/moduli.edn.
+[{:id :fact      :status :есть :where "contracts.Fact, таблица facts"
+  :summary "Факт: день, вид, товар, кол-во, сумма, площадка, источник. Журнал только дописывается"
+  :kinds [:sale :return :commission :logistics :purchase]}
+ {:id :product   :status :есть :where "contracts.Product, таблица products" :summary "Наш товар: sku, название"}
+ {:id :listing   :status :есть :where "contracts.Listing, таблица listings"
+  :summary "Карточка на площадке: Ozon sku / WB nmID, артикул на площадке, штрихкоды → наш товар (sku)"}
+ {:id :marketplace :status :есть :where "contracts.MARKETPLACES" :summary "Площадка: ozon, wb; новая — шлюз + значение"}
+ {:id :fact-kinds-next :status :план :summary "Новые виды фактов: stock (остаток), receipt (приёмка), shipment (поставка на склад площадки), ads, storage, payout, commission_refund"}
+ {:id :warehouse :status :план :summary "Склад: свой и склады площадок (FBO); у остатка и движения — склад"}
+ {:id :counterparty :status :план :summary "Контрагент: поставщик, площадка, перевозчик"}
+ {:id :document  :status :план :summary "Документ: заказ поставщику, приёмка, поставка, выплата площадки — факты ссылаются на документ"}
+ {:id :money     :status :план :summary "Деньги и период: валюта, курс, календарь закрытия периода"}
+ {:id :user      :status :план :summary "Пользователь и роль: кто видит и меняет; журнал действий"}]

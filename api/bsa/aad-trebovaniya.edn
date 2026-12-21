@@ -1,0 +1,10 @@
+;; api — контроллеры отдельно: общие маршруты и подключение модулей по манифесту.
+[{:id :aad/r-modules :class :system :source :said :from "aac-zadanie"
+  :summary "Система растёт модулями: модуль найден по манифесту, его API подключено, зависимости указаны"
+  :checks ["test_app.py::test_modules_found_by_manifest_with_dependencies"]}
+ {:id :aad/r-first-run :class :system :source :said :from "aac-direktor"
+  :summary "Первый запуск — одной командой: пустая база заполняется с мок-шлюзов"
+  :checks ["test_app.py::test_first_run_seeds_from_mock_gateways"]}
+ {:id :aad/r-sync-api :class :system :source :inferred :from "aad-direktor"
+  :summary "Синхронизация и загрузка CSV — через API; неверный период и неизвестный файл — 422"
+  :checks ["test_app.py::test_sync_endpoint_idempotent_and_checks_period" "test_app.py::test_csv_upload"]}]

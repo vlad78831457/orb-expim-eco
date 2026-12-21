@@ -1,0 +1,7 @@
+;; Шлюзы: транспорт + разбор.
+[{:id :aad/d-transport :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "Шлюз = транспорт (HTTP или мок-сервер) + разбор. Мок отвечает как API: пути, листание, фильтр дат — тесты проверяют боевой разбор"}
+ {:id :aad/d-listings-first :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "Сначала карточки, потом операции: Ozon даёт в операциях свой sku, WB — nmID; артикул продавца берётся из карточки"}
+ {:id :aad/q-api-versions :ts "2026-12-21" :pillar [:arch] :kind :question :status :open
+  :summary "Ozon переводит финансы на /v1/finance/accrual/*, WB — отчёт о реализации v5 на новую версию: поля сверить по документации и ключу до боя"}]
