@@ -64,7 +64,14 @@ docker compose up --build
 
 ## Как выглядит
 
-Кадры сняты на стенде с демо-данными (`make screens`, Playwright).
+**Данные задания** (`make screens`, Playwright, стенд):
+
+| | |
+|---|---|
+| **Сводка**: сколько заработали, какие товары в плюсе, где расходы, деньги в остатках ![](docs/screens/10-svodka.png) | **Детализация** «Товар А · ozon»: продажа, партии FIFO, расходы, формула ![](docs/screens/11-detalizaciya.png) |
+| **Фильтр периода** 06.12–07.12: только WB А и Ozon Б ![](docs/screens/12-period.png) | **Операции**: поступления, продажи, расходы ![](docs/screens/13-operacii.png) |
+
+**Сверх задания** — ноябрьский мок, 6 товаров (`EXPIM_DATASET=demo`, `make screens SET=demo`):
 
 | | |
 |---|---|

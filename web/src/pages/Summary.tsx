@@ -13,7 +13,7 @@ export function Summary() {
   const [detail, setDetail] = useState<{ title: string; d: Detail } | null>(null);
   const [msg, setMsg] = useState("");
   const load = () => api.summary(f).then(setData, (e) => setMsg(String(e)));
-  useEffect(() => { load(); }, [f]);
+  useEffect(() => { load(); setDetail(null); }, [f]);  // другой фильтр — старая детализация уже не про эти цифры
 
   const open = (title: string, sku?: string, mp?: string) =>
     api.detail(f, sku, mp).then((d) => { setDetail({ title, d }); setTimeout(() => document.getElementById("detail")?.scrollIntoView({ behavior: "smooth" }), 50); });

@@ -2,6 +2,9 @@
 .PHONY: help up down test test-all pytest web-test check status demo screens
 
 T ?=
+SET ?= zadanie
+NET ?= $(notdir $(CURDIR))_default
+WHEELS ?=
 
 help: ## список команд
 	@grep -E '^[a-z-]+:.*## ' Makefile | sed 's/:.*## /\t/'
@@ -41,8 +44,8 @@ status: ## открытое из think/ всех частей
 demo: ## пересоздать тестовые данные шлюзов (детерминированно)
 	docker run --rm --network none -u $$(id -u):$$(id -g) -v $(PWD):/r -w /r -e PYTHONPATH=/r/core/src:/r/gateways/src python:3.12-slim python -m expim.gateways.demo gateways/fixtures
 
-screens: ## скриншоты для демонстрации: стек должен быть поднят (make up); PNG → docs/screens
+screens: ## скриншоты: стек поднят (make up); SET=zadanie|demo, NET=<сеть стека>, WHEELS=<папка колёс без сети>; PNG → docs/screens
 	mkdir -p docs/screens
-	docker run --rm --network $$(basename $(PWD))_default -u $$(id -u):$$(id -g) -e HOME=/tmp \
-	  -v $(PWD)/tools/screens:/s:ro -v $(PWD)/docs/screens:/out \
-	  mcr.microsoft.com/playwright/python:v1.49.0-jammy sh -c "pip install -q --user playwright==1.49.0 && python /s/shoot.py http://web /out"
+	docker run --rm --network $(NET) -u $$(id -u):$$(id -g) -e HOME=/tmp \
+	  -v $(PWD)/tools/screens:/s:ro -v $(PWD)/docs/screens:/out $(if $(WHEELS),-v $(abspath $(WHEELS)):/wheels:ro) \
+	  mcr.microsoft.com/playwright/python:v1.49.0-jammy sh -c "pip install -q --user $(if $(WHEELS),--no-index --find-links /wheels) playwright==1.49.0 && python /s/shoot.py http://web /out $(SET)"
