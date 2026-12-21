@@ -1,0 +1,5 @@
+[
+  {"mp": "ozon", "mp_id": "OZ-1001", "commission": 300, "logistics": 100, "ads": 150},
+  {"mp": "wb", "mp_id": "77001", "commission": 150, "logistics": 50, "ads": 100},
+  {"mp": "ozon", "mp_id": "OZ-1002", "commission": 240, "logistics": 120, "ads": 80}
+]

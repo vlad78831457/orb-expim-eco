@@ -1,0 +1,32 @@
+;; Модуль finance — управленческий отчёт по заданию 2 (bsa/raw/aag-zadanie-polnoe.md).
+[{:id :aag/r-fifo :class :business :source :said :from "aag-zadanie-polnoe"
+  :summary "Себестоимость по FIFO: продажа берёт ранние партии; поступление задним числом пересчитывает; недостача — предупреждение"
+  :checks ["core/tests/test_fifo.py::test_task_data_fifo" "core/tests/test_fifo.py::test_backdated_receipt_changes_cost"
+           "core/tests/test_fifo.py::test_shortage_flagged_not_negative" "core/tests/test_fifo.py::test_return_puts_units_back_at_sold_cost"]}
+ {:id :aag/r-pnl :class :business :source :said :from "aag-zadanie-polnoe"
+  :summary "Выручка, расходы, прибыль, маржа по товарам и площадкам; на данных задания Ozon А 650, WB А 200, Ozon Б 760"
+  :checks ["test_api.py::test_task_numbers"]}
+ {:id :aag/r-stock-value :class :business :source :said :from "aag-zadanie-polnoe"
+  :summary "Остатки и их стоимость — непроданные партии × цена партии на конец периода (2 800 на данных задания)"
+  :checks ["test_api.py::test_task_numbers" "test_api.py::test_period_and_mp_filters"]}
+ {:id :aag/r-period :class :business :source :said :from "aag-zadanie-polnoe"
+  :summary "Фильтр периода и площадки"
+  :checks ["test_api.py::test_period_and_mp_filters"]}
+ {:id :aag/r-detail :class :business :source :said :from "aag-zadanie-polnoe"
+  :summary "Детализация: из каких продаж, партий FIFO и расходов сложилась цифра"
+  :checks ["test_api.py::test_detail_shows_operations_and_lots"]}
+ {:id :aag/r-add :class :business :source :said :from "aag-zadanie-polnoe"
+  :summary "Добавить поступление или продажу — отчёт пересчитан"
+  :checks ["test_api.py::test_new_sale_and_receipt_recalculate" "test_api.py::test_bad_input"]}
+ {:id :aag/r-sql :class :system :source :said :from "aag-zadanie-polnoe"
+  :summary "Отчёт строится SQL-запросом (report.sql); совпадает с расчётом в коде"
+  :checks ["test_api.py::test_sql_report_matches_python_and_is_published"]}
+ {:id :aag/r-backdated :class :system :source :said :from "aag-zadanie-polnoe"
+  :summary "Данные площадок задним числом: тот же id операции с другим содержанием — новая версия, история хранится"
+  :checks ["core/tests/test_storage.py::test_backdated_change_is_new_version"]}
+ {:id :aag/r-ids :class :business :source :said :from "aag-zadanie-polnoe"
+  :summary "Разные id товара на площадках → один наш товар; неизвестный id — ошибка, а не потеря"
+  :checks ["gateways/tests/test_json_files.py::test_task_data_maps_marketplace_ids" "gateways/tests/test_json_files.py::test_unknown_marketplace_id_rejected"]}
+ {:id :aag/r-oversell :class :system :source :inferred :from "aag-zadanie-polnoe"
+  :summary "Продано больше, чем поступило — в «Требует внимания», себестоимость не занижается молча"
+  :checks ["test_api.py::test_oversell_shown_as_problem"]}]

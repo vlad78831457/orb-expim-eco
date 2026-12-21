@@ -14,3 +14,11 @@ td:nth-child(-n+3),th:nth-child(-n+3){text-align:left}
 tr.loss{background:#fdecec} tr.low{background:#fff7e0} tr.nocost{color:#888} tbody tr:hover{outline:1px solid #9ab}
 .err{color:#b00} .miss{color:#b00} .issues li{margin:4px 0} small{color:#667} .mods{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
 .board{display:grid;grid-template-columns:repeat(3,1fr);gap:12px} .col h3{margin:4px 0} .task{margin-top:8px} .task.done{opacity:.55} .acts{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap} .msg{background:#eef6ff;padding:6px 10px;border-radius:6px}
+.tile.click,tr.click{cursor:pointer} .tile.big b{font-size:26px;color:#176b2c} .warn{border-left:4px solid #d33}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px} .grid3{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:12px}
+@media (max-width:1100px){.grid2,.grid3{grid-template-columns:1fr}}
+.card h3{margin:4px 0 8px} .card h4{margin:6px 0} table.fin{box-shadow:none} table.small td,table.small th{padding:4px 6px;font-size:13px}
+td.barcell{width:90px} .barpos,.barneg{display:block;height:10px;border-radius:3px} .barpos{background:#4caf50} .barneg{background:#e05252}
+.hbar{display:grid;grid-template-columns:90px 1fr 100px 50px;gap:8px;align-items:center;margin:6px 0} .hbar i{display:block;height:12px;background:#f0a030;border-radius:3px}
+.split{display:flex;gap:16px;flex-wrap:wrap;color:#445} .formula{background:#f3f6fa;padding:8px 10px;border-radius:6px}
+.form{display:flex;gap:8px;flex-wrap:wrap;align-items:center} .form input[type=number]{width:80px}

@@ -29,3 +29,8 @@ export function byRole<T extends { role: string; status: string; id: number }>(t
   for (const r in out) out[r].sort((a, b) => (a.status === b.status ? b.id - a.id : a.status === "open" ? -1 : 1));
   return out;
 }
+
+/** Ширина полосы в процентах от максимума (для отрицательных — по модулю). */
+export const bar = (v: number, max: number): number => (max ? Math.round((Math.abs(v) / max) * 100) : 0);
+
+export const rub = (v: number | null | undefined): string => (v == null ? "—" : `${fmt(v)} ₽`);

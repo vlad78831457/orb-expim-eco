@@ -25,3 +25,13 @@ def client(store):
     from expim.api.app import create_app
     from expim.gateways.registry import gateways
     return TestClient(create_app(store, gateways("mock"), first_run_seed=True))
+
+
+@pytest.fixture
+def zclient(store):
+    """Приложение на данных тестового задания (Товар А и Б, декабрь)."""
+    from fastapi.testclient import TestClient
+
+    from expim.api.app import create_app
+    from expim.gateways.registry import gateways
+    return TestClient(create_app(store, gateways("mock"), first_run_seed=True, dataset="zadanie"))

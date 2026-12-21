@@ -1,5 +1,5 @@
 // Клиент API: один на все модули; страницы не знают про fetch.
-import type { CatalogRow, Efficiency, Explain, Inventory, Issue, Module, Task, Tasks } from "./types";
+import type { CatalogRow, Detail, Efficiency, Explain, Inventory, Issue, Module, Operations, Summary, Task, Tasks } from "./types";
 
 async function req<T>(path: string, init?: RequestInit): Promise<T> {
   const r = await fetch(path, init);
@@ -27,6 +27,12 @@ export const api = {
   link: (mp: string, mp_id: string, sku: string) =>
     req<{ ok: boolean }>("/api/catalog/link", json({ mp, mp_id, sku })),
   modules: () => req<Module[]>("/api/modules"),
+  summary: (f: Filter) => req<Summary>(`/api/finance/summary?${query(f)}`),
+  detail: (f: Filter, sku?: string, mp?: string) => req<Detail>(`/api/finance/detail?${query({ ...f, mp: mp ?? f.mp })}${sku ? `&sku=${encodeURIComponent(sku)}` : ""}`),
+  operations: (f: Filter) => req<Operations>(`/api/finance/operations?${query(f)}`),
+  addReceipt: (b: { day: string; sku: string; name?: string; qty: number; price: number }) => req<Summary["total"]>("/api/finance/receipts", json(b)),
+  addSale: (b: { day: string; mp: string; sku: string; qty: number; price: number; commission: number; logistics: number; ads: number }) =>
+    req<Summary["total"]>("/api/finance/sales", json(b)),
   inventory: (mp?: string) => req<Inventory>(`/api/inventory${mp ? `?mp=${mp}` : ""}`),
   tasks: () => req<Tasks>("/api/automation/tasks"),
   done: (id: number, result?: string, note?: string) => req<{ task: Task; next: Task[] }>(`/api/automation/tasks/${id}/done`, json({ result, note })),

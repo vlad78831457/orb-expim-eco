@@ -35,20 +35,31 @@ class SqliteStorage:
             raise RuntimeError(f"база {path} не подготовлена: сначала миграции (служба db, make db)")
 
     # --- факты (журнал) ---
+    SAME = ("day", "kind", "sku", "qty", "amount", "mp", "warehouse")
+
     def append(self, facts: list[Fact]) -> int:
-        before = self.count()
+        """Новых записей. Повтор того же — пропуск; тот же source с другим содержанием — новая версия (правка задним числом)."""
+        n = 0
         with self.db:
-            self.db.executemany(
-                "INSERT OR IGNORE INTO facts(day,kind,sku,qty,amount,mp,source,warehouse) "
-                "VALUES(:day,:kind,:sku,:qty,:amount,:mp,:source,:warehouse)",
-                [f.row() for f in facts])
-        return self.count() - before
+            for f in facts:
+                row = f.row()
+                last = self.db.execute("SELECT * FROM facts WHERE source = ? ORDER BY version DESC LIMIT 1", (f.source,)).fetchone()
+                if last and all(last[k] == row[k] for k in self.SAME):
+                    continue
+                self.db.execute("INSERT INTO facts(day,kind,sku,qty,amount,mp,source,warehouse,version) "
+                                "VALUES(:day,:kind,:sku,:qty,:amount,:mp,:source,:warehouse,:version)",
+                                {**row, "version": last["version"] + 1 if last else 1})
+                n += 1
+        return n
 
     def count(self) -> int:
         return self.db.execute("SELECT count(*) FROM facts").fetchone()[0]
 
+    def versions(self, source: str) -> list[dict]:
+        return [dict(r) for r in self.db.execute("SELECT * FROM facts WHERE source = ? ORDER BY version", (source,))]
+
     def facts(self, mp=None, day_from: date | None = None, day_to: date | None = None) -> list[Fact]:
-        q, a = "SELECT * FROM facts WHERE 1=1", []
+        q, a = "SELECT * FROM facts_current WHERE 1=1", []
         if mp:
             q, a = q + " AND (mp = ? OR kind = 'purchase')", a + [mp]
         if day_from:
@@ -57,6 +68,17 @@ class SqliteStorage:
             q, a = q + " AND day <= ?", a + [day_to.isoformat()]
         return [Fact(date.fromisoformat(r["day"]), r["kind"], r["sku"], r["qty"], r["amount"], r["mp"], r["source"], r["warehouse"])
                 for r in self.db.execute(q + " ORDER BY day, id", a)]
+
+    # --- FIFO и отчёты на SQL ---
+    def replace_allocations(self, rows: list[dict]) -> None:
+        with self.db:
+            self.db.execute("DELETE FROM fifo_allocations")
+            self.db.executemany("INSERT INTO fifo_allocations(sale_source,sale_day,sku,mp,lot_source,lot_day,qty,unit_cost,cost) "
+                                "VALUES(:sale_source,:sale_day,:sku,:mp,:lot_source,:lot_day,:qty,:unit_cost,:cost)", rows)
+
+    def sql(self, query: str, params: dict) -> list[dict]:
+        """Отчётный запрос (только чтение). Запросы пишутся на переносимом SQL — тот же текст пойдёт в Postgres."""
+        return [dict(r) for r in self.db.execute(query, params)]
 
     # --- справочник ---
     def upsert_products(self, products: list[Product]) -> None:

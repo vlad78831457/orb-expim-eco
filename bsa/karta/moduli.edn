@@ -19,9 +19,9 @@
  {:id :supply             :status :план :order 7 :from :nuzhen
   :summary "Поставки на склады площадок (FBO): что, сколько и когда отгрузить"
   :reads [:fact :warehouse :listing] :writes [:document] :needs [:warehouse :document]}
- {:id :finance            :status :план :order 8 :from :zadanie :task "финансовую и управленческую отчётность"
-  :summary "P&L по периодам, выплаты площадок, расходы, сверка с отчётами площадок"
-  :reads [:fact :document :money] :writes [] :needs [:money :document]}
+ {:id :finance            :status :есть :order 2 :from :zadanie :task "финансовую и управленческую отчётность"
+  :summary "Выручка, себестоимость FIFO, расходы, прибыль, маржа; деньги в остатках; детализация; дальше — P&L по месяцам, выплаты, сверка"
+  :reads [:fact :product :listing] :writes [:fact :allocation]}
  {:id :ads                :status :план :order 9 :from :nuzhen
   :summary "Реклама: расходы на продвижение по товару — иначе юнит-экономика неполная"
   :reads [:listing] :writes [:fact] :needs [:fact-kinds-next]}

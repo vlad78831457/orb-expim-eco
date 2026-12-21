@@ -3,17 +3,20 @@ import { Catalog } from "./pages/Catalog";
 import { Efficiency } from "./pages/Efficiency";
 import { Inventory } from "./pages/Inventory";
 import { Modules } from "./pages/Modules";
+import { Operations } from "./pages/Operations";
+import { Summary } from "./pages/Summary";
 import { Tasks } from "./pages/Tasks";
 
 // Страница на модуль; новый модуль — новая вкладка.
 const PAGES = {
+  summary: ["Сводка", Summary], operations: ["Операции", Operations],
   efficiency: ["Эффективность", Efficiency], inventory: ["Склад", Inventory], tasks: ["Задачи", Tasks],
   catalog: ["Каталог", Catalog], modules: ["Модули", Modules],
 } as const;
 type Page = keyof typeof PAGES;
 
 export function App() {
-  const [page, setPage] = useState<Page>("efficiency");
+  const [page, setPage] = useState<Page>("summary");
   const Comp = PAGES[page][1];
   return (
     <>

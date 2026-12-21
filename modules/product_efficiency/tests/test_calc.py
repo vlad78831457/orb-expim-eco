@@ -13,14 +13,14 @@ def F(kind, qty, amount, mp="ozon", sku="A", n=[0]):
 
 
 def test_unit_economics_by_hand():
-    # закупка 10 шт по 100 и 10 по 200 → себестоимость 150; продано 3 по 500, возврат 1
+    # закупка 10 шт по 100 и 10 по 200; продано 3 по 500 (FIFO: 3 × 100), возврат 1 (обратно по 100)
     facts = [F("purchase", 10, 1000), F("purchase", 10, 2000), F("sale", 3, 1500), F("return", 1, 500),
              F("commission", 0, 150), F("logistics", 0, 90)]
     [row] = calc.efficiency(facts, {"A": "Товар"})
-    assert row.unit_cost == 150
-    assert (row.net_qty, row.revenue, row.cogs) == (2, 1000, 300)
-    assert row.margin == 1000 - 150 - 90 - 300 == 460
-    assert round(row.margin_pct, 2) == 0.46 and row.status == "норма"
+    assert row.unit_cost == 100
+    assert (row.net_qty, row.revenue, row.cogs) == (2, 1000, 200)
+    assert row.margin == 1000 - 150 - 90 - 200 == 560
+    assert round(row.margin_pct, 2) == 0.56 and row.status == "норма"
 
 
 def test_loss_and_no_cost_statuses():

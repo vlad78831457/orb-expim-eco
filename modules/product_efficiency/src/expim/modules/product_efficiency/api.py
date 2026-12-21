@@ -20,8 +20,8 @@ def router(ctx: Ctx) -> APIRouter:
     def rows(mp, day_from, day_to, by_mp):
         if mp and mp not in MARKETPLACES:
             raise HTTPException(422, f"mp — одно из {MARKETPLACES}")
-        facts = resolve(ctx.store.facts(mp, day_from, day_to), ctx.store.aliases())
-        return calc.efficiency(facts, ctx.store.products(), by_mp=by_mp)
+        facts = resolve(ctx.store.facts(), ctx.store.aliases())  # вся история: FIFO считается по ней
+        return calc.efficiency(facts, ctx.store.products(), by_mp, mp, day_from, day_to)
 
     @r.get("/efficiency")
     def efficiency(mp: str | None = None, day_from: date | None = Query(None, alias="from"),
