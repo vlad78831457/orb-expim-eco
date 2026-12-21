@@ -7,8 +7,9 @@
   :depends-on [:aaa/raw-new]
   :summary "Один репозиторий с корнем: think/, bsa/, src/, tools/; подрепозиториев нет; работа — ag10, проверки в Docker без сети"}
 
- {:id :aaa/q-purpose :ts "2026-12-21" :pillar [:req] :kind :question :status :wait-vlad
+ {:id :aaa/q-purpose :ts "2026-12-21" :pillar [:req] :kind :question :status :done
   :depends-on [:aaa/raw-new]
+  :answer "тестовое EXPIM: прототип модуля системы управленческой аналитики (Ozon, WB); модуль — эффективность товаров (think/aac)"
   :summary "Что такое orb-expim: назначение, для кого, что должно получиться? Ответ — сырьём, дословно; с него начнётся БСА"
   :why "Имя без описания: expim — эксперименты? импорт/экспорт? Не угадываю — код в src/ только после «да» по БСА (evo-bsa)."}
 

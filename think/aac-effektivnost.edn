@@ -1,0 +1,25 @@
+;; aac — прототип модуля «Эффективность товаров» по заданию EXPIM (bsa/raw/aac-zadanie.md).
+;; Директор, 2026-12-21: {:модуль :эффективность-товаров :основа :свой-прототип-по-образцу-ядра :стек :python-fastapi
+;;   :важно ["доказать что сможем развивать" "as code остается особенно первый запукс"]}
+[{:id :aac/raw-choice :ts "2026-12-21" :pillar [:raw] :kind :canon :status :active
+  :summary "Директор: модуль — эффективность товаров; свой прототип по образцу ядра; Python FastAPI; доказать развитие; as code, особенно первый запуск"}
+
+ {:id :aac/d-not-core :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :depends-on [:aac/raw-choice]
+  :summary "Не брать готовое ядро и Sheets-фреймворк: идеи (журнал фактов, модуль с манифестом, носитель — только данные), а код свой и малый"
+  :why "Ядро на Go несёт чужую предметную область и тяжёлый запуск; Sheets-фреймворк требует доступа Google у проверяющего. Задание — прототип модуля, который запускается одной командой."}
+
+ {:id :aac/d-layers :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :depends-on [:aac/d-not-core]
+  :summary "Слои: адаптеры → журнал фактов (только дописывание) → модули с манифестом → API, дашборд, CSV, ассистент; ADR-001…003"}
+
+ {:id :aac/c-first-run :ts "2026-12-21" :pillar [:arch] :kind :canon :status :active
+  :depends-on [:aac/raw-choice]
+  :summary "Первый запуск как код: docker compose up → пустой журнал сам заполняется демо-данными; тест test_first_run_seeds_demo"}
+
+ {:id :aac/m-run :ts "2026-12-21" :pillar [:plan] :kind :measure :status :done
+  :verifies [:aac/c-first-run]
+  :summary "Проверено: свежий контейнер, пустой том — 862 факта, отчёт, «почему так»; 20 тестов pytest без сети; сводка трассировки"}
+
+ {:id :aac/t-next :ts "2026-12-21" :pillar [:plan] :kind :tail :status :open
+  :summary "Дальше модулями (docs/ARCHITECTURE.md): склад и оборачиваемость, закупки, API площадок по расписанию, ассистент собственника"}]
