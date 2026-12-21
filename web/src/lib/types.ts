@@ -34,3 +34,17 @@ export interface Task {
   status: "open" | "done"; result: string | null; note: string | null; parent_id: number | null; created_at: string | null;
 }
 export interface Tasks { roles: Record<Role, string>; tasks: Task[] }
+
+export interface Money { revenue: number; cogs: number; commission: number; logistics: number; ads: number; expenses: number; profit: number; margin_pct: number | null }
+export interface FinRow extends Money { sku: string; name: string; mp: Mp; qty: number; short_qty: number }
+export interface StockLot { sku: string; name: string; lot: string; day: string; left: number; unit_cost: number; value: number }
+export interface Summary {
+  total: Money & { stock_value: number };
+  rows: FinRow[]; by_product: (Money & { sku: string })[]; by_mp: (Money & { mp: Mp })[];
+  expenses: { kind: string; name: string; amount: number; share_pct: number | null }[];
+  stock: StockLot[]; problems: string[];
+}
+export interface Op { day: string; kind: string; sku: string; name?: string; mp: Mp | null; qty: number; amount: number; price?: number | null; source: string; versions?: number }
+export interface Alloc { sale_source: string; sale_day: string; sku: string; mp: Mp; lot_source: string | null; lot_day: string | null; qty: number; unit_cost: number | null; cost: number | null }
+export interface Detail { sales: Op[]; fifo: Alloc[]; expenses: Op[]; formula: { revenue: number; cogs: number; expenses: number; profit: number; text: string } }
+export interface Operations { receipts: Op[]; sales: Op[]; expenses: Op[] }

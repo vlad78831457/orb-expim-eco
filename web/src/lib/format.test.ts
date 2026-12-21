@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { query } from "./api";
-import { byRole, fmt, nextSort, rowClass, sortRows, stockClass } from "./format";
+import { bar, byRole, fmt, nextSort, rowClass, rub, sortRows, stockClass } from "./format";
 
 describe("format", () => {
   it("числа по-русски, пустое — прочерк", () => {
@@ -35,5 +35,17 @@ describe("склад и задачи", () => {
     const g = byRole(t, ["analyst", "sales", "buyer"]);
     expect(g.analyst.map((x) => x.id)).toEqual([3, 2]);
     expect(g.sales).toEqual([]);
+  });
+});
+
+describe("сводка", () => {
+  it("полоса — доля от максимума, убыток по модулю", () => {
+    expect(bar(650, 760)).toBe(86);
+    expect(bar(-380, 760)).toBe(50);
+    expect(bar(5, 0)).toBe(0);
+  });
+  it("рубли", () => {
+    expect(rub(null)).toBe("—");
+    expect(rub(1610)).toBe(`${(1610).toLocaleString("ru-RU")} ₽`);
   });
 });

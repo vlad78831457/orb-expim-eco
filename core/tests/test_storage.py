@@ -58,3 +58,17 @@ def test_events_once_by_key_and_task_lifecycle(store):
     assert store.close_task(tid, "да", "ok") and not store.close_task(tid, "нет", None), "закрыть можно один раз"
     t = store.task(tid)
     assert (t.status, t.result, t.results) == ("done", "да", ["да", "нет"]) and not store.open_topic("r:A:ozon")
+
+
+def test_backdated_change_is_new_version(store):
+    assert store.append([F("s:1")]) == 1
+    changed = Fact(date(2026, 11, 1), "sale", "A", 2, 250.0, "ozon", "s:1")  # площадка поправила продажу задним числом
+    assert store.append([changed]) == 1 and store.append([changed]) == 0
+    assert [(f.qty, f.amount) for f in store.facts()] == [(2, 250.0)], "действует последняя версия"
+    assert [v["version"] for v in store.versions("s:1")] == [1, 2], "история сохранена"
+
+
+def test_report_sql_and_allocations(store):
+    store.replace_allocations([{"sale_source": "s", "sale_day": "2026-12-05", "sku": "A", "mp": "ozon", "lot_source": "r",
+                                "lot_day": "2026-12-01", "qty": 1, "unit_cost": 800, "cost": 800}])
+    assert store.sql("SELECT sum(cost) AS c FROM fifo_allocations WHERE sku = :s", {"s": "A"}) == [{"c": 800}]

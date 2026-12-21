@@ -2,12 +2,14 @@
 ;; :есть — уже в core/src/expim/core/contracts.py и в схеме; :план — понадобится модулю из bsa/karta/moduli.edn.
 [{:id :fact      :status :есть :where "contracts.Fact, таблица facts"
   :summary "Факт: день, вид, товар, кол-во, сумма, площадка, источник. Журнал только дописывается"
-  :kinds [:sale :return :commission :logistics :purchase :stock]}
+  :kinds [:sale :return :commission :logistics :ads :purchase :stock]
+  :versions "правка задним числом — новая версия (source + version), отчёты читают facts_current"}
+ {:id :allocation :status :есть :where "core/fifo.py, таблица fifo_allocations" :summary "FIFO: продажа ← партия, шт × цена; производное, пересчитывается из фактов"}
  {:id :product   :status :есть :where "contracts.Product, таблица products" :summary "Наш товар: sku, название"}
  {:id :listing   :status :есть :where "contracts.Listing, таблица listings"
   :summary "Карточка на площадке: Ozon sku / WB nmID, артикул на площадке, штрихкоды → наш товар (sku)"}
  {:id :marketplace :status :есть :where "contracts.MARKETPLACES" :summary "Площадка: ozon, wb; новая — шлюз + значение"}
- {:id :fact-kinds-next :status :план :summary "Новые виды фактов: receipt (приёмка), shipment (поставка на склад площадки), ads, storage, payout, commission_refund"}
+ {:id :fact-kinds-next :status :план :summary "Новые виды фактов: receipt (приёмка), shipment (поставка на склад площадки), storage, payout, commission_refund"}
  {:id :warehouse :status :есть :where "Fact.warehouse (строка)" :summary "Склад: пока имя склада площадки у снимка остатка; справочник складов и свой склад — с модулем supply"}
  {:id :event     :status :есть :where "contracts.Event, таблица events, core/events.py" :summary "Событие: вид, ключ (один раз), данные. Шина: модуль сообщает, подписчики реагируют"}
  {:id :task      :status :есть :where "contracts.Task, таблица tasks" :summary "Задача роли: тема (одна открытая), варианты итога, родитель — из какой задачи выросла"}

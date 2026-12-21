@@ -1,0 +1,12 @@
+{
+  "id": "finance",
+  "name": "Финансы",
+  "version": "0.1.0",
+  "summary": "Управленческий отчёт: выручка, себестоимость по FIFO, расходы, прибыль, маржа; остатки в деньгах; из каких операций сложилась каждая цифра; ввод поступлений и продаж",
+  "depends": ["catalog"],
+  "reads": ["purchase", "sale", "return", "commission", "logistics", "ads", "listings.sku"],
+  "writes": ["purchase", "sale", "commission", "logistics", "ads", "fifo_allocations"],
+  "api": ["GET /api/finance/summary", "GET /api/finance/detail", "GET /api/finance/operations",
+          "POST /api/finance/receipts", "POST /api/finance/sales", "GET /api/finance/report.sql"],
+  "next": ["P&L по месяцам и сравнение периодов", "выплаты площадок и сверка с их отчётами", "налоги и общехозяйственные расходы", "закрытие периода"]
+}

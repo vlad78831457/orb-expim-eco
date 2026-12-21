@@ -1,0 +1,17 @@
+[{:id :aag/d-fifo-core :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "FIFO — в ядре (core/fifo.py): им считают и финансы, и эффективность; средневзвешенная себестоимость убрана"
+  :why "Один метод себестоимости во всей системе, иначе две вкладки показывают разную прибыль"}
+ {:id :aag/d-full-recompute :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "FIFO пересчитывается с нуля по всей истории перед отчётом и пишется в fifo_allocations"
+  :why "Верно при любых правках задним числом; на объёмах прототипа — миллисекунды. Дальше — от даты изменения (docs/ZADANIE-3.md)"}
+ {:id :aag/d-versions :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "Правка площадки задним числом — новая версия факта (source + version), отчёты читают facts_current"
+  :why "Журнал остаётся только дописываемым; видно, что и когда поменялось"}
+ {:id :aag/d-same-day :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "В один день: поступления → продажи → возвраты; внутри — порядок записи"
+  :why "Возврат раньше продажи того же дня терялся (поймано тестом)"}
+ {:id :aag/d-expense-day :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "Расходы задания даны «к продажам» без даты — им ставится день той продажи (товар × площадка)"}
+ {:id :aag/d-dataset :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "Первый запуск — данные задания (EXPIM_DATASET=zadanie); ноябрьский мок — EXPIM_DATASET=demo"
+  :why "Директор: {:первый-экран :данные-задания}"}]

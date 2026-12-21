@@ -10,7 +10,7 @@ def test_first_run_seeds_from_mock_gateways(client):
 
 def test_modules_found_by_manifest_with_dependencies(client):
     mods = {m["id"]: m for m in client.get("/api/modules").json()}
-    assert set(mods) == {"automation", "catalog", "inventory", "product_efficiency"}
+    assert set(mods) == {"automation", "catalog", "finance", "inventory", "product_efficiency"}
     assert mods["product_efficiency"]["depends"] == ["catalog"]
     paths = set(client.get("/openapi.json").json()["paths"])
     assert all(a.split(" ")[1] in paths for m in mods.values() for a in m["api"]), "манифест не врёт про API"
