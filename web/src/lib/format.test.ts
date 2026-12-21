@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { query } from "./api";
-import { fmt, nextSort, rowClass, sortRows } from "./format";
+import { byRole, fmt, nextSort, rowClass, sortRows, stockClass } from "./format";
 
 describe("format", () => {
   it("числа по-русски, пустое — прочерк", () => {
@@ -20,5 +20,20 @@ describe("format", () => {
   it("запрос: пустые фильтры не уходят", () => {
     expect(query({ byMp: true })).toBe("by_mp=true");
     expect(query({ mp: "wb", from: "2026-11-01", byMp: false })).toBe("mp=wb&from=2026-11-01&by_mp=false");
+  });
+});
+
+
+describe("склад и задачи", () => {
+  it("склад: кончается красным, залежался жёлтым", () => {
+    expect(stockClass("кончается")).toBe("loss");
+    expect(stockClass("залежался")).toBe("low");
+    expect(stockClass("норма")).toBe("");
+  });
+  it("задачи по ролям: открытые сверху, новые раньше", () => {
+    const t = [{ id: 1, role: "buyer", status: "open" }, { id: 2, role: "analyst", status: "done" }, { id: 3, role: "analyst", status: "open" }];
+    const g = byRole(t, ["analyst", "sales", "buyer"]);
+    expect(g.analyst.map((x) => x.id)).toEqual([3, 2]);
+    expect(g.sales).toEqual([]);
   });
 });

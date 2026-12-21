@@ -64,3 +64,13 @@ class WbGateway:
             res.facts.append(Fact(day, "logistics", sku, 0, row["delivery_rub"], "wb", src))
         else:
             res.skip(op)
+
+    def stocks(self, day: date, listings: list[Listing]) -> Pulled:
+        """Остатки на складах WB — факты stock (снимок на день). statistics-api /api/v1/supplier/stocks."""
+        by_nm = {x.mp_id: x.article for x in listings if x.mp == "wb"}
+        res = Pulled()
+        for r in self.stats.call("GET", "/api/v1/supplier/stocks", params={"dateFrom": "2019-06-20"}) or []:
+            sku = by_nm.get(str(r["nmId"])) or r["supplierArticle"]
+            res.facts.append(Fact(day, "stock", sku, r["quantity"], 0, "wb",
+                                  f"wb:stock:{day}:{r['warehouseName']}:{r['nmId']}", r["warehouseName"]))
+        return res

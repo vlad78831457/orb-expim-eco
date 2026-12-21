@@ -18,6 +18,12 @@ ITEMS = [  # наш артикул, название, закупка, цена, 
     ("CUP-07", "Кружка термо 350 мл", 260, 990, 70, 0.15, 0.19, 1500077, None, "4600000000077", None),
 ]
 START, DAYS = date(2026, 11, 1), 28
+# Остатки на конец периода (по складам), без случайности: чайник и кружка на Ozon кончаются, коврик залежался.
+STOCKS = {  # наш артикул: (Ozon: Хоругвино, Казань), (WB: Коледино, Электросталь)
+    "KET-01": ((8, 4), (35, 25)), "BOT-05": ((40, 30), (30, 20)), "LMP-12": ((25, 20), (5, 3)),
+    "TOW-03": ((35, 25), (25, 15)), "MAT-20": ((180, 120), (150, 100)), "CUP-07": ((3, 2), None),
+}
+OZON_WH, WB_WH = ("Хоругвино", "Казань"), ("Коледино", "Электросталь")
 
 
 def build(out: Path) -> None:
@@ -76,6 +82,16 @@ def build(out: Path) -> None:
             ozon["operations"].append({"operation_id": op_id, "operation_type": "OperationMarketplaceServiceStorage",
                                        "operation_date": f"{day} 00:00:00", "accruals_for_sale": 0, "sale_commission": 0,
                                        "amount": -350, "type": "services", "items": [], "services": []})
+    for sku, name, *_rest in ITEMS:
+        o_sku, nm, barcode, wb_art = _rest[5], _rest[6], _rest[7], _rest[8]
+        oz, wbs = STOCKS[sku]
+        ozon.setdefault("stocks", []).extend(
+            {"sku": o_sku, "item_code": sku, "item_name": name, "free_to_sell_amount": q, "promised_amount": 0,
+             "reserved_amount": 0, "warehouse_name": w} for w, q in zip(OZON_WH, oz))
+        if nm and wbs:
+            wb.setdefault("stocks", []).extend(
+                {"lastChangeDate": f"{START + timedelta(days=DAYS - 1)}T00:00:00", "warehouseName": w, "supplierArticle": wb_art,
+                 "nmId": nm, "barcode": barcode, "quantity": q, "quantityFull": q} for w, q in zip(WB_WH, wbs))
     (demo / "ozon.json").write_text(json.dumps(ozon, ensure_ascii=False, indent=1), encoding="utf-8")
     (demo / "wb.json").write_text(json.dumps(wb, ensure_ascii=False, indent=1), encoding="utf-8")
     with open(demo / "purchases.csv", "w", newline="", encoding="utf-8") as f:

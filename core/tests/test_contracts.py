@@ -27,3 +27,12 @@ def test_listing_sku_defaults_to_article_and_rejects_bad():
         Listing("avito", "1", "A", "x")
     with pytest.raises(ValueError, match="без id"):
         Listing("ozon", "", "A", "x")
+
+
+def test_event_bus_wakes_handlers_once():
+    from expim.core.events import EventBus
+    from expim.core.sqlite import SqliteStorage
+    bus, seen = EventBus(SqliteStorage()), []
+    bus.subscribe(lambda i, e: seen.append(e.key))
+    assert bus.emit("a.b", "k", {}) and bus.emit("a.b", "k", {}) is None
+    assert seen == ["k"]

@@ -1,0 +1,7 @@
+;; Ядро: новое в aae — остаток со складом, события и задачи.
+[{:id :aae/r-expand :class :system :source :inferred :from "aae-direktor"
+  :summary "Новый вид факта и поле склада — миграцией расширения: старые модули не меняются и их отчёты те же"
+  :checks ["test_storage.py::test_stock_fact_keeps_warehouse" "modules/product_efficiency/tests/test_calc.py::test_stock_facts_do_not_change_report"]}
+ {:id :aae/r-bus :class :system :source :inferred :from "aae-direktor"
+  :summary "Шина событий: событие один раз по ключу; модули не зовут друг друга напрямую"
+  :checks ["test_contracts.py::test_event_bus_wakes_handlers_once" "test_storage.py::test_events_once_by_key_and_task_lifecycle"]}]

@@ -3000,5 +3000,97 @@
    "ppvz_for_pay": 0,
    "delivery_rub": 1023.0
   }
+ ],
+ "stocks": [
+  {
+   "lastChangeDate": "2026-11-28T00:00:00",
+   "warehouseName": "Коледино",
+   "supplierArticle": "KET-01",
+   "nmId": 210001,
+   "barcode": "4600000000011",
+   "quantity": 35,
+   "quantityFull": 35
+  },
+  {
+   "lastChangeDate": "2026-11-28T00:00:00",
+   "warehouseName": "Электросталь",
+   "supplierArticle": "KET-01",
+   "nmId": 210001,
+   "barcode": "4600000000011",
+   "quantity": 25,
+   "quantityFull": 25
+  },
+  {
+   "lastChangeDate": "2026-11-28T00:00:00",
+   "warehouseName": "Коледино",
+   "supplierArticle": "BOT-05",
+   "nmId": 210005,
+   "barcode": "4600000000055",
+   "quantity": 30,
+   "quantityFull": 30
+  },
+  {
+   "lastChangeDate": "2026-11-28T00:00:00",
+   "warehouseName": "Электросталь",
+   "supplierArticle": "BOT-05",
+   "nmId": 210005,
+   "barcode": "4600000000055",
+   "quantity": 20,
+   "quantityFull": 20
+  },
+  {
+   "lastChangeDate": "2026-11-28T00:00:00",
+   "warehouseName": "Коледино",
+   "supplierArticle": "LMP12",
+   "nmId": 210012,
+   "barcode": "4600000000122",
+   "quantity": 5,
+   "quantityFull": 5
+  },
+  {
+   "lastChangeDate": "2026-11-28T00:00:00",
+   "warehouseName": "Электросталь",
+   "supplierArticle": "LMP12",
+   "nmId": 210012,
+   "barcode": "4600000000122",
+   "quantity": 3,
+   "quantityFull": 3
+  },
+  {
+   "lastChangeDate": "2026-11-28T00:00:00",
+   "warehouseName": "Коледино",
+   "supplierArticle": "TOW-03",
+   "nmId": 210003,
+   "barcode": "4600000000033",
+   "quantity": 25,
+   "quantityFull": 25
+  },
+  {
+   "lastChangeDate": "2026-11-28T00:00:00",
+   "warehouseName": "Электросталь",
+   "supplierArticle": "TOW-03",
+   "nmId": 210003,
+   "barcode": "4600000000033",
+   "quantity": 15,
+   "quantityFull": 15
+  },
+  {
+   "lastChangeDate": "2026-11-28T00:00:00",
+   "warehouseName": "Коледино",
+   "supplierArticle": "MAT-20",
+   "nmId": 210020,
+   "barcode": "4600000000200",
+   "quantity": 150,
+   "quantityFull": 150
+  },
+  {
+   "lastChangeDate": "2026-11-28T00:00:00",
+   "warehouseName": "Электросталь",
+   "supplierArticle": "MAT-20",
+   "nmId": 210020,
+   "barcode": "4600000000200",
+   "quantity": 100,
+   "quantityFull": 100
+  }
  ]
 }

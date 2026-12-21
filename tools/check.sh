@@ -5,7 +5,7 @@ cd "$(dirname "$0")/.."
 fail=0
 err() { echo "FAIL: $*"; fail=1; }
 
-for f in README.md CHANGELOG.md Makefile compose.yaml Dockerfile web/Dockerfile tests.edn think/README.md bsa/README.md bsa/karta/moduli.edn bsa/karta/dannye.edn docs/ARCHITECTURE.md docs/GATEWAYS.md db/README.md; do
+for f in README.md CHANGELOG.md Makefile compose.yaml Dockerfile web/Dockerfile tests.edn think/README.md bsa/README.md bsa/karta/moduli.edn bsa/karta/dannye.edn docs/ARCHITECTURE.md docs/GATEWAYS.md docs/STRUCTURE.md db/README.md; do
   [ -f "$f" ] || err "нет файла $f"
 done
 [ -f AGENTS.md ] || [ -f AGENTS_DUMY.md ] || err "нет AGENTS.md (или черновика AGENTS_DUMY.md)"
@@ -46,7 +46,7 @@ karta() { # karta <что> <sed для moduli.edn> <кусок FAIL>
   rm -rf "$T"
 }
 karta "модуль из плана объявлен готовым" 's/{:id :sales              :status :план/{:id :sales :status :есть/' "модуль sales: в карте :есть, а папка modules/sales нет"
-karta "модуль читает нет таких данных"   's/:reads \[:listing :product :fact\] :writes \[:listing\]/:reads [:orders] :writes [:listing]/' "нет общих данных :orders"
+karta "модуль читает нет таких данных"   's/:reads \[:listing :product :fact\] :writes/:reads [:orders] :writes/' "нет общих данных :orders"
 karta "направление задания без модуля"   's/:task "ИИ-ассистентов и агентов"//' "направление задания без модуля: ИИ-ассистентов и агентов"
 
 # Сетка выбирает тесты по изменённому: правка ядра задевает модули и api, правка веба — только веб.

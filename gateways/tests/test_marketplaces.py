@@ -64,3 +64,10 @@ def test_live_needs_keys_and_mode_checked(monkeypatch):
         gateways("live")
     with pytest.raises(ValueError, match="mock или live"):
         gateways("prod")
+
+
+def test_stocks_by_warehouse_mapped_to_article():
+    for gw in (OzonGateway(OzonMock.load("ozon"), page_size=5), WbGateway(WbMock.load("wb"))):
+        res = gw.stocks(date(2026, 11, 30), gw.listings())
+        assert res.facts and {f.kind for f in res.facts} == {"stock"} and all(f.warehouse for f in res.facts)
+        assert "KET-01" in {f.sku for f in res.facts}

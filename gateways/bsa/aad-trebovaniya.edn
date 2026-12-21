@@ -17,5 +17,8 @@
  {:id :aad/r-csv :class :system :source :inferred :from "aac-zadanie"
   :summary "Выгрузки CSV — тоже шлюз; плохая строка — ошибка с местом"
   :checks ["test_csv_files.py::test_csv_sources_map_to_one_model" "test_csv_files.py::test_bad_csv_rejected_with_place"]}
+ {:id :aae/r-stocks :class :system :source :said :from "aae-direktor"
+  :summary "Остатки по складам Ozon и WB со шлюзов (мок) → факты stock на конец периода"
+  :checks ["test_marketplaces.py::test_stocks_by_warehouse_mapped_to_article"]}
  {:id :aad/r-api-verify :class :system :source :inferred :from "aad-direktor"
   :summary "Поля разбора сверить с текущей документацией Ozon (finance → /v1/finance/accrual) и WB (отчёт v5 → новая версия) до боя (пожелание)"}]

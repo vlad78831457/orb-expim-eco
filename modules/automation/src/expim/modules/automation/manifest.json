@@ -1,0 +1,14 @@
+{
+  "id": "automation",
+  "name": "Задачи и процессы",
+  "version": "0.1.0",
+  "summary": "Лёгкая автоматизация: событие → задачи ролям по правилам (rules.json); итог задачи → следующие задачи",
+  "depends": [],
+  "reads": ["events", "tasks"],
+  "writes": ["tasks", "events"],
+  "emits": ["task.done"],
+  "api": ["GET /api/automation/tasks", "POST /api/automation/tasks/{task_id}/done", "GET /api/automation/rules",
+          "GET /api/automation/events", "POST /api/automation/signals"],
+  "next": ["сроки и просрочка", "исполнитель (пользователь) вместо роли — модуль access", "расписание: загрузка со шлюзов и сигналы по ночам",
+           "уведомления в Telegram/почту", "правила из интерфейса"]
+}

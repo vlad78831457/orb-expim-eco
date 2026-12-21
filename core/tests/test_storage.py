@@ -43,3 +43,18 @@ def test_migrations_once_and_schema_required(tmp_path):
     with pytest.raises(RuntimeError, match="не подготовлена"):
         SqliteStorage(tmp_path / "empty.db", auto_migrate=False)
     assert SqliteStorage(tmp_path / "x.db", auto_migrate=False).count() == 0
+
+
+def test_stock_fact_keeps_warehouse(store):
+    store.append([Fact(date(2026, 11, 30), "stock", "A", 7, 0, "wb", "s:1", "Коледино")])
+    assert store.facts()[0].warehouse == "Коледино"
+
+
+def test_events_once_by_key_and_task_lifecycle(store):
+    from expim.core.contracts import Event, Task
+    assert store.add_event(Event("x.y", "k1", {"a": 1})) and store.add_event(Event("x.y", "k1", {"a": 2})) is None
+    tid = store.add_task(Task(0, "analyst", "t", "A", "r", "r:A:ozon", {"sku": "A"}, ["да", "нет"]))
+    assert store.open_topic("r:A:ozon")
+    assert store.close_task(tid, "да", "ok") and not store.close_task(tid, "нет", None), "закрыть можно один раз"
+    t = store.task(tid)
+    assert (t.status, t.result, t.results) == ("done", "да", ["да", "нет"]) and not store.open_topic("r:A:ozon")

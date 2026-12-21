@@ -4304,5 +4304,115 @@
     }
    ]
   }
+ ],
+ "stocks": [
+  {
+   "sku": 1500011,
+   "item_code": "KET-01",
+   "item_name": "Чайник стеклянный 1,7 л",
+   "free_to_sell_amount": 8,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Хоругвино"
+  },
+  {
+   "sku": 1500011,
+   "item_code": "KET-01",
+   "item_name": "Чайник стеклянный 1,7 л",
+   "free_to_sell_amount": 4,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Казань"
+  },
+  {
+   "sku": 1500055,
+   "item_code": "BOT-05",
+   "item_name": "Бутылка спортивная 0,7 л",
+   "free_to_sell_amount": 40,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Хоругвино"
+  },
+  {
+   "sku": 1500055,
+   "item_code": "BOT-05",
+   "item_name": "Бутылка спортивная 0,7 л",
+   "free_to_sell_amount": 30,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Казань"
+  },
+  {
+   "sku": 1500122,
+   "item_code": "LMP-12",
+   "item_name": "Лампа настольная LED",
+   "free_to_sell_amount": 25,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Хоругвино"
+  },
+  {
+   "sku": 1500122,
+   "item_code": "LMP-12",
+   "item_name": "Лампа настольная LED",
+   "free_to_sell_amount": 20,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Казань"
+  },
+  {
+   "sku": 1500033,
+   "item_code": "TOW-03",
+   "item_name": "Полотенце махровое 70×140",
+   "free_to_sell_amount": 35,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Хоругвино"
+  },
+  {
+   "sku": 1500033,
+   "item_code": "TOW-03",
+   "item_name": "Полотенце махровое 70×140",
+   "free_to_sell_amount": 25,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Казань"
+  },
+  {
+   "sku": 1500200,
+   "item_code": "MAT-20",
+   "item_name": "Коврик для йоги 6 мм",
+   "free_to_sell_amount": 180,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Хоругвино"
+  },
+  {
+   "sku": 1500200,
+   "item_code": "MAT-20",
+   "item_name": "Коврик для йоги 6 мм",
+   "free_to_sell_amount": 120,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Казань"
+  },
+  {
+   "sku": 1500077,
+   "item_code": "CUP-07",
+   "item_name": "Кружка термо 350 мл",
+   "free_to_sell_amount": 3,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Хоругвино"
+  },
+  {
+   "sku": 1500077,
+   "item_code": "CUP-07",
+   "item_name": "Кружка термо 350 мл",
+   "free_to_sell_amount": 2,
+   "promised_amount": 0,
+   "reserved_amount": 0,
+   "warehouse_name": "Казань"
+  }
  ]
 }

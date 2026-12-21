@@ -10,7 +10,7 @@ def test_first_run_seeds_from_mock_gateways(client):
 
 def test_modules_found_by_manifest_with_dependencies(client):
     mods = {m["id"]: m for m in client.get("/api/modules").json()}
-    assert set(mods) == {"catalog", "product_efficiency"}
+    assert set(mods) == {"automation", "catalog", "inventory", "product_efficiency"}
     assert mods["product_efficiency"]["depends"] == ["catalog"]
     paths = set(client.get("/openapi.json").json()["paths"])
     assert all(a.split(" ")[1] in paths for m in mods.values() for a in m["api"]), "манифест не врёт про API"
@@ -33,3 +33,10 @@ def test_app_refuses_unmigrated_db(tmp_path, monkeypatch):
     monkeypatch.setenv("EXPIM_DB", str(tmp_path / "new.db"))
     with pytest.raises(RuntimeError, match="не подготовлена"):
         main()
+
+
+def test_first_run_raises_tasks_from_signals(client):
+    tasks = client.get("/api/automation/tasks").json()["tasks"]
+    rules = {t["rule"] for t in tasks}
+    assert {"running-out", "overstock", "loss"} <= rules, "склад и эффективность сообщили, автоматизация раздала задачи"
+    assert client.post("/api/automation/signals").json() == {"inventory": 0, "product_efficiency": 0}, "повтор — без новых событий"

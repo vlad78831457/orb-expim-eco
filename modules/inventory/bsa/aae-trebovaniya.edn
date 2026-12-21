@@ -1,0 +1,15 @@
+;; Модуль inventory — склад.
+[{:id :aae/r-stock :class :business :source :said :from "aae-direktor"
+  :summary "Остаток по каждому складу площадки — последний снимок; итог по товару и площадке"
+  :checks ["test_calc.py::test_latest_snapshot_per_warehouse_and_days_left" "test_api.py::test_inventory_from_mock_stocks"]}
+ {:id :aae/r-days :class :business :source :inferred :from "aae-direktor"
+  :summary "Скорость продаж (продажи минус возвраты за 14 дней), дни запаса; кончается, залежался, нет в наличии"
+  :checks ["test_calc.py::test_overstock_and_no_sales" "test_calc.py::test_sold_out_and_returns_net"]}
+ {:id :aae/r-reorder :class :business :source :inferred :from "aae-direktor"
+  :summary "Сколько докупить — до 45 дней запаса; уходит в задачу закупщику через аналитика"
+  :checks ["test_calc.py::test_latest_snapshot_per_warehouse_and_days_left" "modules/automation/tests/test_engine.py::test_running_out_reorder_qty_to_buyer"]}
+ {:id :aae/r-inv-guard :class :system :source :inferred :from "aae-direktor"
+  :summary "Нет снимков — пустой отчёт; неверная площадка — 422"
+  :checks ["test_calc.py::test_no_snapshots_no_rows" "test_api.py::test_inventory_bad_marketplace"]}
+ {:id :aae/r-own-wh :class :business :source :inferred :from "aae-direktor"
+  :summary "Свой склад: приёмка, отгрузка на площадки, остаток (пожелание — с модулем supply)"}]

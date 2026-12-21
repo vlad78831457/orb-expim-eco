@@ -43,3 +43,9 @@ def test_explain_without_key_uses_rules(monkeypatch):
     row = calc.efficiency([F("purchase", 1, 400), F("sale", 1, 500), F("logistics", 0, 200)], {})[0]
     r = explain(row)
     assert r["source"] == "rules" and any("Убыток" in x for x in r["rules"])
+
+
+def test_stock_facts_do_not_change_report():
+    base = [F("purchase", 1, 400), F("sale", 1, 500)]
+    with_stock = base + [Fact(D, "stock", "A", 50, 0, "ozon", "s", "Казань"), Fact(D, "stock", "Z", 9, 0, "wb", "s2", "Коледино")]
+    assert calc.efficiency(base, {}) == calc.efficiency(with_stock, {}), "новый вид факта старый модуль не читает"

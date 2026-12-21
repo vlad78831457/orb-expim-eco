@@ -14,6 +14,7 @@ KINDS = {
     "commission": "комиссия маркетплейса, руб",
     "logistics": "логистика и доставка, руб",
     "purchase": "закупка: qty штук, amount — сумма закупки, руб",
+    "stock": "остаток на складе на день: qty штук (снимок, не движение); warehouse — склад",
 }
 
 
@@ -26,6 +27,7 @@ class Fact:
     amount: float
     mp: str | None  # маркетплейс; у закупки — None
     source: str  # откуда факт: файл и строка — для трассировки
+    warehouse: str | None = None  # склад (остаток); миграция 003 — расширение, старые факты без склада
 
     def __post_init__(self):
         if self.kind not in KINDS:
@@ -67,3 +69,33 @@ class Listing:
             raise ValueError(f"карточка без id или артикула: {self}")
         if not self.sku:
             object.__setattr__(self, "sku", self.article)
+
+
+ROLES = {"analyst": "аналитик", "sales": "продажник", "buyer": "закупщик"}
+
+
+@dataclass(frozen=True)
+class Event:
+    """Событие: что случилось в данных или в работе. key — один раз (повтор сигнала не плодит события)."""
+    kind: str  # <модуль>.<что>: catalog.new_product, inventory.running_out, task.done …
+    key: str
+    payload: dict
+
+
+@dataclass
+class Task:
+    id: int
+    role: str
+    title: str
+    sku: str | None
+    rule: str
+    topic: str  # одна открытая задача на тему: повтор сигнала не плодит задачи
+    payload: dict
+    results: list[str]  # варианты закрытия; пусто — просто «готово»
+    status: str = "open"
+    result: str | None = None
+    note: str | None = None
+    parent_id: int | None = None
+    event_id: int | None = None
+    created_at: str | None = None
+    done_at: str | None = None

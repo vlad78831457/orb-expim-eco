@@ -18,3 +18,14 @@ export function sortRows<T extends Record<string, unknown>>(rows: T[], s: Sort<k
 }
 
 export const nextSort = <K extends string>(s: Sort<K>, key: K): Sort<K> => ({ key, dir: s.key === key ? (-s.dir as 1 | -1) : 1 });
+
+export const stockClass = (status: string): string =>
+  status === "нет в наличии" || status === "кончается" ? "loss" : status === "залежался" ? "low" : "";
+
+/** Задачи по ролям: открытые сверху, новые раньше старых. */
+export function byRole<T extends { role: string; status: string; id: number }>(tasks: T[], roles: string[]): Record<string, T[]> {
+  const out: Record<string, T[]> = Object.fromEntries(roles.map((r) => [r, []]));
+  for (const t of tasks) (out[t.role] ??= []).push(t);
+  for (const r in out) out[r].sort((a, b) => (a.status === b.status ? b.id - a.id : a.status === "open" ? -1 : 1));
+  return out;
+}

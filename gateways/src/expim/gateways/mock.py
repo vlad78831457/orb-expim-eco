@@ -40,7 +40,12 @@ class OzonMock(MockServer):
         pages = max(1, -(-len(ops) // n))
         return {"result": {"operations": ops[(body["page"] - 1) * n: body["page"] * n], "page_count": pages, "row_count": len(ops)}}
 
+    def stocks(self, _, body):
+        rows = self.data.get("stocks", [])
+        return {"result": {"rows": rows[body["offset"]: body["offset"] + body["limit"]]}}
+
     routes = {("POST", "/v3/product/list"): product_list, ("POST", "/v3/product/info/list"): product_info,
+              ("POST", "/v2/analytics/stock_on_warehouses"): stocks,
               ("POST", "/v3/finance/transaction/list"): transactions}
 
 
@@ -57,4 +62,8 @@ class WbMock(MockServer):
                 and r["rrd_id"] > int(params["rrdid"])]
         return rows[: int(params["limit"])]
 
-    routes = {("POST", "/content/v2/get/cards/list"): cards, ("GET", "/api/v5/supplier/reportDetailByPeriod"): report}
+    def stocks(self, _p, _b):
+        return self.data.get("stocks", [])
+
+    routes = {("POST", "/content/v2/get/cards/list"): cards, ("GET", "/api/v5/supplier/reportDetailByPeriod"): report,
+              ("GET", "/api/v1/supplier/stocks"): stocks}

@@ -71,3 +71,18 @@ class OzonGateway:
         logistics = abs(sum(s["price"] for s in op.get("services", [])))
         if logistics:
             res.facts.append(Fact(day, "logistics", sku, 0, round(logistics, 2), "ozon", src + "#logistics"))
+
+    def stocks(self, day: date, listings: list[Listing]) -> Pulled:
+        """Остатки FBO по складам Ozon на день — факты stock (снимок). /v2/analytics/stock_on_warehouses."""
+        by_id = {x.mp_id: x.article for x in listings if x.mp == "ozon"}
+        res, offset = Pulled(), 0
+        while True:
+            rows = self.t.call("POST", "/v2/analytics/stock_on_warehouses",
+                               body={"limit": self.page_size, "offset": offset, "warehouse_type": "ALL"})["result"]["rows"]
+            for r in rows:
+                sku = by_id.get(str(r["sku"])) or r.get("item_code") or f"ozon:{r['sku']}"
+                res.facts.append(Fact(day, "stock", sku, r["free_to_sell_amount"], 0, "ozon",
+                                      f"ozon:stock:{day}:{r['warehouse_name']}:{r['sku']}", r["warehouse_name"]))
+            if len(rows) < self.page_size:
+                return res
+            offset += len(rows)
