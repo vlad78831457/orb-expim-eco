@@ -1,0 +1,16 @@
+;; aaa — замысел orb-expim: новый проект одним репозиторием в мастерской.
+;; Директор, 2026-12-21: {:orb-expim-eco {:новый "одним репозиторием" :ag10 "делаем тут"}}
+[{:id :aaa/raw-new :ts "2026-12-21" :pillar [:raw] :kind :canon :status :active
+  :summary "Директор: новый проект orb-expim-eco — одним репозиторием, делаем в мастерской ag10"}
+
+ {:id :aaa/d-one-repo :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :depends-on [:aaa/raw-new]
+  :summary "Один репозиторий с корнем: think/, bsa/, src/, tools/; подрепозиториев нет; работа — ag10, проверки в Docker без сети"}
+
+ {:id :aaa/q-purpose :ts "2026-12-21" :pillar [:req] :kind :question :status :wait-vlad
+  :depends-on [:aaa/raw-new]
+  :summary "Что такое orb-expim: назначение, для кого, что должно получиться? Ответ — сырьём, дословно; с него начнётся БСА"
+  :why "Имя без описания: expim — эксперименты? импорт/экспорт? Не угадываю — код в src/ только после «да» по БСА (evo-bsa)."}
+
+ {:id :aaa/t-agents :ts "2026-12-21" :pillar [:agent] :kind :tail :status :open
+  :summary "AGENTS.md и CLAUDE.md проекта — копирует директор: cp AGENTS_DUMY.md AGENTS.md; CLAUDE.md — строка @AGENTS.md"}]

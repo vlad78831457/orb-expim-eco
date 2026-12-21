@@ -1,0 +1,9 @@
+services:
+  test:
+    build: tools
+    image: orb-expim-eco-tools
+    network_mode: none          # правила штаба §2: тесту сеть не нужна; сеть — только у сборки образа
+    working_dir: /repo
+    volumes:
+      - .:/repo:ro
+    command: ["sh", "tools/check.sh"]
