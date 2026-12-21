@@ -2,4 +2,7 @@
 think
 bsa
 tools
+docs
+web
+**/__pycache__
 *.db

@@ -1,0 +1,7 @@
+;; web — отдельно от api: React + TypeScript, статика в nginx, /api — прокси.
+[{:id :aad/r-web-apart :class :system :source :said :from "aad-direktor"
+  :summary "Веб отдельным контейнером на React + TS; типы ответов API описаны; страница на модуль"
+  :checks ["web/src/lib/format.test.ts::запрос: пустые фильтры не уходят"]}
+ {:id :aad/r-web-table :class :business :source :inferred :from "aac-zadanie"
+  :summary "Таблица: сортировка по любому столбцу, подсветка по статусу, числа по-русски"
+  :checks ["web/src/lib/format.test.ts::сортировка" "web/src/lib/format.test.ts::строка по статусу"]}]

@@ -1,0 +1,18 @@
+;; Модуль product_efficiency — требования (БСА как код). :checks — тесты в modules/product_efficiency/tests.
+[{:id :aac/r-unit-economics :class :business :source :inferred :from "aac-zadanie"
+  :summary "По товару: выручка, комиссия, логистика, себестоимость, маржа, ROI; себестоимость — средневзвешенная закупка"
+  :checks ["test_calc.py::test_unit_economics_by_hand" "test_calc.py::test_by_marketplace_split_and_cost_shared"]}
+ {:id :aac/r-flags :class :business :source :inferred :from "aac-zadanie"
+  :summary "Убыточные и без себестоимости видны сразу: статус строки, подсветка, число убыточных"
+  :checks ["test_calc.py::test_loss_and_no_cost_statuses" "test_api.py::test_efficiency_report_and_loss_found"]}
+ {:id :aac/r-explain :class :business :source :inferred :from "aac-zadanie"
+  :summary "«Почему так» по товару: считает код, модель только объясняет; без ключа — правила"
+  :checks ["test_calc.py::test_explain_without_key_uses_rules" "test_api.py::test_csv_for_sheets_and_explain"]}
+ {:id :aac/r-sheets :class :business :source :inferred :from "aac-zadanie"
+  :summary "Отчёт выгружается в CSV для Google Таблиц (IMPORTDATA)"
+  :checks ["test_api.py::test_csv_for_sheets_and_explain"]}
+ {:id :aac/r-bad-input :class :system :source :inferred :from "aac-zadanie"
+  :summary "Неверная площадка — 422, нет товара — 404"
+  :checks ["test_api.py::test_bad_marketplace_422_and_unknown_sku_404"]}
+ {:id :aac/r-stock :class :business :source :inferred :from "aac-zadanie"
+  :summary "Оборачиваемость и дни запаса — нужны остатки: модуль inventory (пожелание, не сделано)"}]

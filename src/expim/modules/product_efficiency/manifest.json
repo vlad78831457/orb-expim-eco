@@ -1,9 +1,0 @@
-{
-  "id": "product_efficiency",
-  "name": "Эффективность товаров",
-  "version": "0.1.0",
-  "reads": ["sale", "return", "commission", "logistics", "purchase"],
-  "writes": [],
-  "api": ["/api/products/efficiency", "/api/products/{sku}/explain", "/api/products/efficiency.csv"],
-  "next": ["склад: остатки и оборачиваемость (читает purchase и sale)", "закупки: план по скорости продаж", "ассистент: вопросы собственника по данным модулей"]
-}

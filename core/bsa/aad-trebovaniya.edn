@@ -1,0 +1,15 @@
+;; Ядро — общие данные и хранилище (карта данных — bsa/karta/dannye.edn).
+[{:id :aad/r-unified :class :business :source :said :from "aac-zadanie"
+  :summary "Модули используют единые данные: факт, товар, карточка — один договор для всех"
+  :checks ["test_contracts.py::test_fact_rejects_bad" "test_contracts.py::test_listing_sku_defaults_to_article_and_rejects_bad"]}
+ {:id :aad/r-ledger :class :system :source :inferred :from "aac-zadanie"
+  :summary "Журнал фактов только дописывается; повтор источника не пишется"
+  :checks ["test_storage.py::test_ledger_append_only_and_idempotent"]}
+ {:id :aad/r-storage-contract :class :system :source :said :from "aad-direktor"
+  :summary "Хранилище — за интерфейсом, как у Postgres: модули не знают SQLite; контрактные тесты для любой реализации"
+  :checks ["test_storage.py::test_filters_keep_purchases" "test_storage.py::test_listing_link_survives_reload_and_gives_alias"]}
+ {:id :aad/r-db-apart :class :system :source :said :from "aad-direktor"
+  :summary "База отдельно: схема только миграциями, служба db; api не стартует на неподготовленной базе"
+  :checks ["test_storage.py::test_migrations_once_and_schema_required" "api/tests/test_app.py::test_app_refuses_unmigrated_db"]}
+ {:id :aad/r-postgres :class :system :source :said :from "aad-direktor"
+  :summary "Вторая реализация хранилища на Postgres по тем же контрактным тестам (пожелание)"}]

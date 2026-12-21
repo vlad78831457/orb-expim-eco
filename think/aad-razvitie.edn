@@ -1,0 +1,12 @@
+;; aad — развитие прототипа в систему модулей (сырьё: bsa/raw/aad-direktor.edn).
+[{:id :aad/raw :ts "2026-12-21" :pillar [:raw] :kind :canon :status :active
+  :summary "Директор: у каждой части свои bsa think src test; шлюзы Ozon/WB и мок; web, база, контроллер отдельно; выявить модули и общие данные"
+  :why "Ответы: SQLite отдельно с интерфейсами как Postgres; React+TS; второй модуль — каталог (bsa/raw/aad-direktor.edn)"}
+ {:id :aad/d-parts :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active :depends-on [:aad/raw]
+  :summary "Части: core (общие данные, хранилище), gateways, modules/<id>, api, web, db. У каждой — bsa/ think/ src/ tests/; одно пространство имён expim"}
+ {:id :aad/d-map :ts "2026-12-21" :pillar [:req] :kind :decision :status :active :depends-on [:aad/raw]
+  :summary "Карта модулей и общих данных — bsa/karta/*.edn; tools/karta.clj ловит расхождение карты с репозиторием"}
+ {:id :aad/m-stack :ts "2026-12-21" :pillar [:plan] :kind :measure :status :done :verifies [:aad/d-parts]
+  :summary "Проверено: стек db→api→web с нуля — 2 миграции, 775 фактов с мок-шлюзов, React через nginx; перезапуск — 0 миграций, данные целы"}
+ {:id :aad/t-next :ts "2026-12-21" :pillar [:plan] :kind :tail :status :open
+  :summary "Дальше по карте: sales → inventory (нужны склад и вид факта stock) → purchasing; Postgres; ключи площадок — сверка шлюзов"}]

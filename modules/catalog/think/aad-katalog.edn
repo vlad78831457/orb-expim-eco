@@ -1,0 +1,4 @@
+[{:id :aad/d-catalog-second :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active
+  :summary "Второй модуль — каталог (директор): без него Ozon sku и WB nmID не сводятся к одному товару"}
+ {:id :aad/d-link-on-read :ts "2026-12-21" :pillar [:arch] :kind :decision :status :active :depends-on [:aad/d-catalog-second]
+  :summary "Связь карточки с товаром — в listings.sku; к фактам применяется при чтении (resolve), журнал не трогается"}]

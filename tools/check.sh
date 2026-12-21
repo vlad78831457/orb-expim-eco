@@ -1,11 +1,11 @@
 #!/bin/sh
-# Проверка orb-expim-eco: файлы, ссылки, секреты, схема узлов think/, сетка тестов, порчи (каждая — свой FAIL).
+# Проверка orb-expim-eco: файлы, ссылки, секреты, схема узлов think/ всех частей, сетка тестов, трассировка, карта модулей, порчи.
 set -u
 cd "$(dirname "$0")/.."
 fail=0
 err() { echo "FAIL: $*"; fail=1; }
 
-for f in README.md CHANGELOG.md Makefile compose.yaml Dockerfile tests.edn think/README.md bsa/README.md docs/ARCHITECTURE.md; do
+for f in README.md CHANGELOG.md Makefile compose.yaml Dockerfile web/Dockerfile tests.edn think/README.md bsa/README.md bsa/karta/moduli.edn bsa/karta/dannye.edn docs/ARCHITECTURE.md docs/GATEWAYS.md db/README.md; do
   [ -f "$f" ] || err "нет файла $f"
 done
 [ -f AGENTS.md ] || [ -f AGENTS_DUMY.md ] || err "нет AGENTS.md (или черновика AGENTS_DUMY.md)"
@@ -32,10 +32,28 @@ rm -f "$T"
 
 # Трассировка БСА: требование → тест; порча — ссылка на несуществующий тест даёт свой FAIL.
 bb tools/trace.clj || err "трассировка требований"
-T=$(mktemp -d); cp -r bsa tools "$T/"; mkdir -p "$T/src"; cp -r src/tests "$T/src/"
-sed -i 's/test_reimport_is_noop/test_no_such_test/' "$T/bsa/aac-trebovaniya.edn"
-if (cd "$T" && bb tools/trace.clj) 2>&1 | grep -q 'нет теста test_adapters.py::test_no_such_test'; then echo "  ✓ поймано: требование без теста"; else echo "  ✗ не поймано: требование без теста"; fail=1; fi
+T=$(mktemp -d); cp -r bsa tools gateways "$T/"
+sed -i 's/test_reimport_is_noop/test_no_such_test/' "$T/gateways/bsa/aad-trebovaniya.edn"
+if (cd "$T" && bb tools/trace.clj) 2>&1 | grep -q 'нет теста test_csv_files.py::test_no_such_test'; then echo "  ✓ поймано: требование без теста"; else echo "  ✗ не поймано: требование без теста"; fail=1; fi
 rm -rf "$T"
+
+# Карта модулей и общих данных против репозитория; порчи — модуль из плана объявлен готовым, модуль читает чужие данные.
+bb tools/karta.clj || err "карта модулей"
+karta() { # karta <что> <sed для moduli.edn> <кусок FAIL>
+  T=$(mktemp -d); tar --exclude=./.git --exclude='*/node_modules' -cf - . | (cd "$T" && tar xf -)
+  sed -i "$2" "$T/bsa/karta/moduli.edn"
+  if (cd "$T" && bb tools/karta.clj) 2>&1 | grep -q -- "$3"; then echo "  ✓ поймано: $1"; else echo "  ✗ не поймано: $1"; fail=1; fi
+  rm -rf "$T"
+}
+karta "модуль из плана объявлен готовым" 's/{:id :sales              :status :план/{:id :sales :status :есть/' "модуль sales: в карте :есть, а папка modules/sales нет"
+karta "модуль читает нет таких данных"   's/:reads \[:listing :product :fact\] :writes \[:listing\]/:reads [:orders] :writes [:listing]/' "нет общих данных :orders"
+karta "направление задания без модуля"   's/:task "ИИ-ассистентов и агентов"//' "направление задания без модуля: ИИ-ассистентов и агентов"
+
+# Сетка выбирает тесты по изменённому: правка ядра задевает модули и api, правка веба — только веб.
+picked=$(echo core/src/expim/core/contracts.py | bb tools/grid.clj tests.edn --pick | tr '\n' ' ')
+case "$picked" in *modules/catalog/tests*api/tests*) echo "  ✓ сетка: ядро → модули и api" ;; *) err "сетка: правка ядра не задела модули: $picked" ;; esac
+picked=$(echo web/src/App.tsx | bb tools/grid.clj tests.edn --pick | tr '\n' ' ')
+case "$picked" in *pytest*) err "сетка: правка веба гоняет pytest: $picked" ;; *web-test*) echo "  ✓ сетка: веб → только веб" ;; *) err "сетка: правка веба без web-test: $picked" ;; esac
 
 # Порчи — на копии репозитория; каждая должна дать свой FAIL схемы узлов.
 corrupt() { # corrupt <что> <sed> <кусок FAIL>

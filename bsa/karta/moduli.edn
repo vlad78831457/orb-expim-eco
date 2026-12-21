@@ -1,0 +1,39 @@
+;; Карта модулей. :from :zadanie — назван в задании EXPIM (bsa/raw/aac-zadanie.md); :from :nuzhen — не назван, но без него
+;; назван­ные не работают сквозь. :reads/:writes — общие данные из dannye.edn. :order — порядок постройки.
+;; :status :есть — папка modules/<id> обязана существовать (проверка tools/karta.clj), :план — обязана отсутствовать.
+[{:id :catalog            :status :есть :order 1 :from :nuzhen
+  :summary "Каталог: один товар — карточки на всех площадках; связь по штрихкоду; расхождения"
+  :reads [:listing :product :fact] :writes [:listing]}
+ {:id :product_efficiency :status :есть :order 2 :from :zadanie :task "аналитику эффективности товаров"
+  :summary "Юнит-экономика по товару и площадке; убыточные; «почему так»; CSV для Таблиц"
+  :reads [:fact :product :listing] :writes []}
+ {:id :sales              :status :план :order 3 :from :zadanie :task "продажи на маркетплейсах"
+  :summary "Заказы, выкупы, возвраты, отмены по дням; воронка и скорость продаж"
+  :reads [:fact :listing] :writes [] :needs [:fact-kinds-next]}
+ {:id :inventory          :status :план :order 4 :from :zadanie :task "складской и товарный учёт"
+  :summary "Остатки по складам (свой и FBO), движения, оборачиваемость, дни запаса"
+  :reads [:fact :product :warehouse] :writes [:fact] :needs [:warehouse :fact-kinds-next]}
+ {:id :purchasing         :status :план :order 5 :from :zadanie :task "закупки и поступления товаров"
+  :summary "Заказ поставщику, приёмка, план закупки по скорости продаж и сроку поставки"
+  :reads [:fact :product :counterparty] :writes [:fact :document] :needs [:counterparty :document]}
+ {:id :supply             :status :план :order 6 :from :nuzhen
+  :summary "Поставки на склады площадок (FBO): что, сколько и когда отгрузить"
+  :reads [:fact :warehouse :listing] :writes [:document] :needs [:warehouse :document]}
+ {:id :finance            :status :план :order 7 :from :zadanie :task "финансовую и управленческую отчётность"
+  :summary "P&L по периодам, выплаты площадок, расходы, сверка с отчётами площадок"
+  :reads [:fact :document :money] :writes [] :needs [:money :document]}
+ {:id :ads                :status :план :order 8 :from :nuzhen
+  :summary "Реклама: расходы на продвижение по товару — иначе юнит-экономика неполная"
+  :reads [:listing] :writes [:fact] :needs [:fact-kinds-next]}
+ {:id :pricing            :status :план :order 9 :from :nuzhen
+  :summary "Цены и акции по площадкам; цена безубыточности из юнит-экономики"
+  :reads [:listing :fact] :writes []}
+ {:id :automation         :status :план :order 10 :from :zadanie :task "автоматизацию бизнес-процессов"
+  :summary "Расписание загрузок со шлюзов, правила и уведомления (убыток, кончается товар)"
+  :reads [:fact] :writes [] :needs [:user]}
+ {:id :assistant          :status :план :order 11 :from :zadanie :task "ИИ-ассистентов и агентов"
+  :summary "Вопросы собственника по данным модулей: агент вызывает API модулей как инструменты; считает код"
+  :reads [] :writes [] :needs [:user]}
+ {:id :access             :status :план :order 12 :from :nuzhen
+  :summary "Пользователи, роли, журнал действий"
+  :reads [] :writes [] :needs [:user]}]

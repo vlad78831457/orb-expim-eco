@@ -1,0 +1,21 @@
+;; Шлюзы к данным площадок (docs/GATEWAYS.md).
+[{:id :aad/r-gateways :class :business :source :said :from "aad-direktor"
+  :summary "Шлюзы к Ozon и WB: карточки и операции → факты единой модели; артикул — через карточки"
+  :checks ["test_marketplaces.py::test_ozon_pages_and_maps_offer_id" "test_marketplaces.py::test_wb_pages_by_rrdid_and_commission_from_payout"]}
+ {:id :aad/r-mock :class :system :source :said :from "aad-direktor"
+  :summary "Мок к тестовым данным: тот же разбор и листание страниц, что в бою; тесты без сети"
+  :checks ["test_marketplaces.py::test_ozon_pages_and_maps_offer_id" "test_marketplaces.py::test_period_filter"]}
+ {:id :aad/r-not-silent :class :system :source :inferred :from "aad-direktor"
+  :summary "Неразобранные операции и неизвестные товары не теряются молча — попадают в отчёт синхронизации"
+  :checks ["test_marketplaces.py::test_ozon_pages_and_maps_offer_id" "test_marketplaces.py::test_ozon_unknown_item_is_reported"]}
+ {:id :aad/r-sync-idem :class :system :source :inferred :from "aad-direktor"
+  :summary "Повторная синхронизация и повторный файл — без дублей"
+  :checks ["test_marketplaces.py::test_sync_twice_adds_nothing" "test_csv_files.py::test_reimport_is_noop"]}
+ {:id :aad/r-live-keys :class :system :source :inferred :from "aad-direktor"
+  :summary "Бой — только с ключами из окружения; без них понятная ошибка, а не тихий мок"
+  :checks ["test_marketplaces.py::test_live_needs_keys_and_mode_checked"]}
+ {:id :aad/r-csv :class :system :source :inferred :from "aac-zadanie"
+  :summary "Выгрузки CSV — тоже шлюз; плохая строка — ошибка с местом"
+  :checks ["test_csv_files.py::test_csv_sources_map_to_one_model" "test_csv_files.py::test_bad_csv_rejected_with_place"]}
+ {:id :aad/r-api-verify :class :system :source :inferred :from "aad-direktor"
+  :summary "Поля разбора сверить с текущей документацией Ozon (finance → /v1/finance/accrual) и WB (отчёт v5 → новая версия) до боя (пожелание)"}]

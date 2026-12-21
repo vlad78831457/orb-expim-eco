@@ -1,18 +1,46 @@
-# Первый запуск: docker compose up --build → http://localhost:8000 (демо-данные грузятся сами, если журнал пуст).
+# Первый запуск: docker compose up --build → http://localhost:8080 (веб), http://localhost:8000/docs (API).
+# Части отдельно: db (схема, миграции) → api (контроллеры и модули) ← web (React, nginx). Тесты — без сети.
 services:
-  app:
-    build: {context: ., args: {LLM: "${EXPIM_LLM:-0}"}}
-    ports: ["8000:8000"]
-    volumes: [expim-data:/data]
-    environment:
-      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}   # необязательно: без ключа ассистент отвечает по правилам
+  db:                           # SQLite в своём томе; служба применяет миграции db/migrations и завершается
+    build: .
+    image: orb-expim-eco-backend
+    volumes: [expim-db:/db]
+    command: ["python", "-m", "expim.core.migrate", "/db/expim.db"]
 
-  pytest:                       # тесты кода: юнит, адаптеры, API — без сети (правила штаба §2)
+  api:
+    image: orb-expim-eco-backend
+    depends_on: {db: {condition: service_completed_successfully}}
+    ports: ["8000:8000"]
+    volumes: [expim-db:/db]
+    environment:
+      EXPIM_GATEWAYS: ${EXPIM_GATEWAYS:-mock}     # live — API площадок, ключи ниже
+      OZON_CLIENT_ID: ${OZON_CLIENT_ID:-}
+      OZON_API_KEY: ${OZON_API_KEY:-}
+      WB_TOKEN: ${WB_TOKEN:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}   # необязательно: без ключа «почему так» — по правилам
+
+  web:
+    build: web
+    depends_on: [api]
+    ports: ["8080:80"]
+
+  pytest:                       # тесты частей: T=core/tests (по умолчанию все); без сети
     build: {context: ., args: {DEV: "1"}}
+    image: orb-expim-eco-pytest
     network_mode: none
-    volumes: [".:/app:ro"]
-    environment: {PYTHONPATH: /app/src, PYTHONDONTWRITEBYTECODE: "1"}
-    command: ["python", "-m", "pytest", "-q", "-p", "no:cacheprovider", "src/tests"]
+    working_dir: /repo
+    volumes: [".:/repo:ro"]
+    environment: {PYTHONDONTWRITEBYTECODE: "1"}
+    entrypoint: ["python", "-m", "pytest", "-q"]
+    command: []
+
+  web-test:                     # типы TypeScript и тесты веба (vitest); без сети
+    build: {context: web, target: deps}
+    image: orb-expim-eco-web-deps
+    network_mode: none
+    working_dir: /web
+    volumes: ["./web/src:/web/src:ro", "./web/index.html:/web/index.html:ro"]
+    command: ["sh", "-c", "npx tsc --noEmit && npx vitest run"]
 
   test:                         # проверки репозитория: файлы, ссылки, секреты, думы, сетка тестов, трассировка БСА
     build: tools
@@ -23,4 +51,4 @@ services:
     command: ["sh", "tools/check.sh"]
 
 volumes:
-  expim-data:
+  expim-db:
